@@ -1,0 +1,48 @@
+package 'base-cygwin': sdesc ends with '.', fixing
+package 'base-cygwin': sdesc ends with '.', fixing
+exception ReadError while reading relarea/x86_64/release/corrupt/corrupt-2.0.0-1.tar.xz
+file 'invalid-0.hint' in package 'invalid' doesn't follow naming convention
+package 'libproj-devel': double-quote within double-quotes at line 3 (hint files have no escape character)
+package 'libproj-devel': key sdesc has multi-line value
+errors while parsing hints for package 'libproj-devel'
+error parsing libproj-devel-4.8.0-1.hint
+package 'libproj1': double-quote within double-quotes at line 3 (hint files have no escape character)
+package 'libproj1': key sdesc has multi-line value
+errors while parsing hints for package 'libproj1'
+error parsing libproj1-4.8.0-1.hint
+package 'libspiro': invalid UTF-8
+errors while parsing hints for package 'libspiro'
+error parsing libspiro-20071029-1.hint
+package 'libspiro-devel': invalid UTF-8
+errors while parsing hints for package 'libspiro-devel'
+error parsing libspiro-devel-20071029-1.hint
+package 'libspiro0': invalid UTF-8
+errors while parsing hints for package 'libspiro0'
+error parsing libspiro0-20071029-1.hint
+package 'libtextcat': double-quote within double-quotes at line 7 (hint files have no escape character)
+errors while parsing hints for package 'libtextcat'
+error parsing libtextcat-2.2-2.hint
+package 'libtextcat': double-quote within double-quotes at line 7 (hint files have no escape character)
+errors while parsing hints for package 'libtextcat'
+error parsing libtextcat-2.2-2-src.hint
+package 'libtextcat-devel': double-quote within double-quotes at line 7 (hint files have no escape character)
+errors while parsing hints for package 'libtextcat-devel'
+error parsing libtextcat-devel-2.2-2.hint
+package 'libtextcat0': double-quote within double-quotes at line 7 (hint files have no escape character)
+errors while parsing hints for package 'libtextcat0'
+error parsing libtextcat0-2.2-2.hint
+package 'mingw64-i686-binutils': key sdesc has multi-line value
+errors while parsing hints for package 'mingw64-i686-binutils'
+error parsing mingw64-i686-binutils-2.29.1.787c9873-1.hint
+package 'mingw64-i686-binutils-debuginfo': key sdesc has multi-line value
+errors while parsing hints for package 'mingw64-i686-binutils-debuginfo'
+error parsing mingw64-i686-binutils-debuginfo-2.29.1.787c9873-1.hint
+package per-version-incomplete has packages for version 39-1, but no per-version-incomplete-39-1.hint
+package per-version-incomplete has packages for version 39-1, but no per-version-incomplete-39-1-src.hint
+package 'proj': double-quote within double-quotes at line 3 (hint files have no escape character)
+package 'proj': key sdesc has multi-line value
+errors while parsing hints for package 'proj'
+error parsing proj-4.8.0-1.hint
+package 'splint': key sdesc has multi-line value
+errors while parsing hints for package 'splint'
+error parsing splint-3.1.2-1.hint

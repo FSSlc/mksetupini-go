@@ -1,0 +1,9373 @@
+[
+{
+"in": "python2-six\t((>= 1.0)barlibx (= 1.2)",
+"out": [
+"barlibx (= 1.2)",
+"python2-six ((>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0)(>= 1.0))(<2), barfoolibx (= 1.2)",
+"out": [
+"(>= 1.0)(>= 1.0))(<2)",
+"barfoolibx (= 1.2)"
+]
+},
+{
+"in": "python-gipython-gi(<2)",
+"out": [
+"python-gipython-gi (<2)"
+]
+},
+{
+"in": "))(>= 1.0)python-gibaz-devel",
+"out": [
+")) (>= 1.0)",
+"python-gibaz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)python2-sixperl5_032",
+"out": [
+"python2-sixperl5_032"
+]
+},
+{
+"in": " libx (= 1.2)perl5_032  , python-gi,",
+"out": [
+"",
+"libx (= 1.2)perl5_032",
+"python-gi"
+]
+},
+{
+"in": "  \t",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2)(perl5_032",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "(<2)perl5_032python2-six  ((<2)   ",
+"out": [
+"perl5_032python2-six ((<2)"
+]
+},
+{
+"in": "perl5_032\tbaz-devellibx (= 1.2)baz-devel  ",
+"out": [
+"baz-devel",
+"baz-devellibx (= 1.2)",
+"perl5_032"
+]
+},
+{
+"in": "foobaz-devel(>= 1.0)baz-devel)foolibx (= 1.2)",
+"out": [
+"baz-devel)foolibx (= 1.2)",
+"foobaz-devel (>= 1.0)"
+]
+},
+{
+"in": "), \t(>= 1.0)perl5_032,",
+"out": [
+"",
+"(>= 1.0)perl5_032",
+")"
+]
+},
+{
+"in": "(<2)libx (= 1.2)(>= 1.0)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": " baz-devel(<2)perl5_032python-gi",
+"out": [
+"baz-devel (<2)",
+"perl5_032python-gi"
+]
+},
+{
+"in": "perl5_032foopython-gipython2-six",
+"out": [
+"perl5_032foopython-gipython2-six"
+]
+},
+{
+"in": "\tperl5_032python-giperl5_032",
+"out": [
+"perl5_032python-giperl5_032"
+]
+},
+{
+"in": "barbar\t",
+"out": [
+"barbar"
+]
+},
+{
+"in": "perl5_032   ()",
+"out": [
+"perl5_032 ()"
+]
+},
+{
+"in": "python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "(<2)python2-sixpython-gi",
+"out": [
+"python2-sixpython-gi"
+]
+},
+{
+"in": "((>= 1.0)python2-sixperl5_032python-gi)python2-six(<2)",
+"out": [
+"python2-sixperl5_032python-gi)python2-six (<2)"
+]
+},
+{
+"in": "()barpython2-sixbaz-devel",
+"out": [
+"barpython2-sixbaz-devel"
+]
+},
+{
+"in": "  bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  (<2), python2-sixbaz-develpython-gibaz-devel",
+"out": [
+"(<2)",
+"python2-sixbaz-develpython-gibaz-devel"
+]
+},
+{
+"in": "(>= 1.0),(<2)  ,(",
+"out": [
+"(",
+"(<2)",
+"(>= 1.0)"
+]
+},
+{
+"in": "libx (= 1.2),",
+"out": [
+"",
+"libx (= 1.2)"
+]
+},
+{
+"in": "\t), (<2)barbaz-devel,",
+"out": [
+"",
+"(<2)barbaz-devel",
+")"
+]
+},
+{
+"in": " foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "baz-develperl5_032barbar)  ",
+"out": [
+"baz-develperl5_032barbar)"
+]
+},
+{
+"in": "\tpython2-six, )python-gi(",
+"out": [
+")python-gi(",
+"python2-six"
+]
+},
+{
+"in": "foolibx (= 1.2)(>= 1.0)\tfoo",
+"out": [
+"foo",
+"foolibx (= 1.2)"
+]
+},
+{
+"in": "perl5_032,(",
+"out": [
+"(",
+"perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032 ((<2)libx (= 1.2)perl5_032",
+"out": [
+"libx (= 1.2)",
+"perl5_032"
+]
+},
+{
+"in": "(\t, libx (= 1.2)(>= 1.0)baz-devel(<2)foo",
+"out": [
+"(",
+"libx (= 1.2)(>= 1.0)baz-devel(<2)foo"
+]
+},
+{
+"in": "  perl5_032)python-gi",
+"out": [
+"perl5_032)python-gi"
+]
+},
+{
+"in": "( perl5_032(>= 1.0) python2-six(>= 1.0)",
+"out": [
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": "python-gilibx (= 1.2)perl5_032",
+"out": [
+"perl5_032",
+"python-gilibx (= 1.2)"
+]
+},
+{
+"in": ")\t(>= 1.0)(>= 1.0)",
+"out": [
+") (>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0))python-gi,fooperl5_032(<2)baz-devel",
+"out": [
+"(>= 1.0))python-gi",
+"fooperl5_032(<2)baz-devel"
+]
+},
+{
+"in": "\tlibx (= 1.2)bar, perl5_032perl5_032python-gi",
+"out": [
+"libx (= 1.2)bar",
+"perl5_032perl5_032python-gi"
+]
+},
+{
+"in": "(<2))baz-devel",
+"out": [
+")baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  perl5_032perl5_032python-gi",
+"out": [
+"perl5_032perl5_032python-gi"
+]
+},
+{
+"in": "perl5_032foofoo\tlibx (= 1.2)(",
+"out": [
+"libx (= 1.2)",
+"perl5_032foofoo"
+]
+},
+{
+"in": "perl5_032, (>= 1.0)",
+"out": [
+"(>= 1.0)",
+"perl5_032"
+]
+},
+{
+"in": " libx (= 1.2)((bar",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "\t(<2)barbaz-develpython2-sixpython2-six  (>= 1.0)",
+"out": [
+"barbaz-develpython2-sixpython2-six (>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)bar, ",
+"out": [
+"",
+"(<2)bar"
+]
+},
+{
+"in": "perl5_032,, (",
+"out": [
+"",
+"(",
+"perl5_032"
+]
+},
+{
+"in": "baz-develfoo",
+"out": [
+"baz-develfoo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ",foo(>= 1.0)python-gi(",
+"out": [
+"",
+"foo(>= 1.0)python-gi("
+]
+},
+{
+"in": "(  ),",
+"out": [
+"",
+"(  )"
+]
+},
+{
+"in": ", \tpython2-sixpython-gi(, python2-six",
+"out": [
+"",
+"python2-six",
+"python2-sixpython-gi("
+]
+},
+{
+"in": "bar, python2-sixperl5_032)libx (= 1.2)(<2)",
+"out": [
+"bar",
+"python2-sixperl5_032)libx (= 1.2)(<2)"
+]
+},
+{
+"in": "barbarperl5_032,",
+"out": [
+"",
+"barbarperl5_032"
+]
+},
+{
+"in": ",",
+"out": [
+""
+]
+},
+{
+"in": "(<2)(>= 1.0) baz-devellibx (= 1.2)(>= 1.0) ",
+"out": [
+"baz-devellibx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "foo,(>= 1.0)libx (= 1.2)bar  libx (= 1.2)",
+"out": [
+"(>= 1.0)libx (= 1.2)bar  libx (= 1.2)",
+"foo"
+]
+},
+{
+"in": "(>= 1.0)(  python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six(>= 1.0)baz-devellibx (= 1.2)bar(>= 1.0))",
+"out": [
+")",
+"bar (>= 1.0)",
+"baz-devellibx (= 1.2)",
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": " ),",
+"out": [
+"",
+")"
+]
+},
+{
+"in": "python-giperl5_032python2-sixfoobarperl5_032python-gi",
+"out": [
+"python-giperl5_032python2-sixfoobarperl5_032python-gi"
+]
+},
+{
+"in": " ",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2), ((python2-six( )",
+"out": [
+"((python2-six( )",
+"libx (= 1.2)"
+]
+},
+{
+"in": "baz-devel, bar",
+"out": [
+"bar",
+"baz-devel"
+]
+},
+{
+"in": "foo(<2)",
+"out": [
+"foo (<2)"
+]
+},
+{
+"in": "python-gi(>= 1.0)\t\t  \t(<2)",
+"out": [
+"python-gi (>= 1.0)"
+]
+},
+{
+"in": "libx (= 1.2)perl5_032bar",
+"out": [
+"libx (= 1.2)",
+"perl5_032bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)  perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "))\tpython-gipython-gi",
+"out": [
+"))",
+"python-gipython-gi"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "python-gi, \tpython2-six()libx (= 1.2)",
+"out": [
+"python-gi",
+"python2-six()libx (= 1.2)"
+]
+},
+{
+"in": ")bar), ",
+"out": [
+"",
+")bar)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)foo\t",
+"out": [
+"foo"
+]
+},
+{
+"in": " baz-devel  ",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "barlibx (= 1.2)\tbarbaz-develfoo",
+"out": [
+"barbaz-develfoo",
+"barlibx (= 1.2)"
+]
+},
+{
+"in": "baz-develperl5_032barbaz-devel, ",
+"out": [
+"",
+"baz-develperl5_032barbaz-devel"
+]
+},
+{
+"in": "\t,    ",
+"out": [
+""
+]
+},
+{
+"in": "baz-develfoo",
+"out": [
+"baz-develfoo"
+]
+},
+{
+"in": "python2-six(<2)python2-six  ",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "foobarperl5_032perl5_032foofoolibx (= 1.2))",
+"out": [
+")",
+"foobarperl5_032perl5_032foofoolibx (= 1.2)"
+]
+},
+{
+"in": " libx (= 1.2) (",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "foopython2-six\tpython-gi)foo",
+"out": [
+"foopython2-six",
+"python-gi)foo"
+]
+},
+{
+"in": " , ",
+"out": [
+""
+]
+},
+{
+"in": "foopython-gi))  bar,,",
+"out": [
+"",
+"foopython-gi))  bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)(libx (= 1.2)python-giperl5_032python2-six ,",
+"out": [
+"",
+"(>= 1.0)(libx (= 1.2)python-giperl5_032python2-six"
+]
+},
+{
+"in": "\t\t(<2)(,(<2)(<2)\t",
+"out": [
+"(<2)(",
+"(<2)(<2)"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)baz-devel , ))(<2)  ",
+"out": [
+"(>= 1.0)baz-devel",
+"))(<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\t  ,)python2-six, ",
+"out": [
+"",
+")python2-six"
+]
+},
+{
+"in": "perl5_032bar(>= 1.0),(",
+"out": [
+"(",
+"perl5_032bar(>= 1.0)"
+]
+},
+{
+"in": "(<2)  ,python-gi  libx (= 1.2) ",
+"out": [
+"(<2)",
+"python-gi  libx (= 1.2)"
+]
+},
+{
+"in": ")barbar, perl5_032",
+"out": [
+")barbar",
+"perl5_032"
+]
+},
+{
+"in": "perl5_032python2-sixfoo",
+"out": [
+"perl5_032python2-sixfoo"
+]
+},
+{
+"in": "baz-devel, ",
+"out": [
+"",
+"baz-devel"
+]
+},
+{
+"in": "python2-sixbar, perl5_032",
+"out": [
+"perl5_032",
+"python2-sixbar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "baz-devel(<2)(python-gi, (>= 1.0))libx (= 1.2)",
+"out": [
+"(>= 1.0))libx (= 1.2)",
+"baz-devel(<2)(python-gi"
+]
+},
+{
+"in": "(>= 1.0)(>= 1.0), python2-sixbaz-devel, \t",
+"out": [
+"",
+"(>= 1.0)(>= 1.0)",
+"python2-sixbaz-devel"
+]
+},
+{
+"in": " baz-devel, (>= 1.0)(>= 1.0)",
+"out": [
+"(>= 1.0)(>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": "(>= 1.0)  ",
+"out": []
+},
+{
+"in": "  ,  perl5_032barpython-gilibx (= 1.2)",
+"out": [
+"",
+"perl5_032barpython-gilibx (= 1.2)"
+]
+},
+{
+"in": "python-gi barbar",
+"out": [
+"barbar",
+"python27-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "libx (= 1.2)(,libx (= 1.2)(",
+"out": [
+"libx (= 1.2)("
+]
+},
+{
+"in": "baz-devel, ,(<2),",
+"out": [
+"",
+"(<2)",
+"baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)\tperl5_032\t((>= 1.0)(>= 1.0)foo",
+"out": [
+"foo",
+"perl5_032 ((>= 1.0)"
+]
+},
+{
+"in": "barperl5_032, )python2-six",
+"out": [
+")python2-six",
+"barperl5_032"
+]
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": ", )\tbaz-develpython2-sixpython2-six",
+"out": [
+"",
+")\tbaz-develpython2-sixpython2-six"
+]
+},
+{
+"in": "bar, (",
+"out": [
+"(",
+"bar"
+]
+},
+{
+"in": ", foo,bar)",
+"out": [
+"",
+"bar)",
+"foo"
+]
+},
+{
+"in": "  , perl5_032",
+"out": [
+"",
+"perl5_032"
+]
+},
+{
+"in": "  ,",
+"out": [
+""
+]
+},
+{
+"in": ", )(baz-develbarbaz-devel ",
+"out": [
+"",
+")(baz-develbarbaz-devel"
+]
+},
+{
+"in": "libx (= 1.2),",
+"out": [
+"",
+"libx (= 1.2)"
+]
+},
+{
+"in": "baz-devel ,)",
+"out": [
+")",
+"baz-devel"
+]
+},
+{
+"in": ")(>= 1.0) ",
+"out": [
+") (>= 1.0)"
+]
+},
+{
+"in": "     \t",
+"out": []
+},
+{
+"in": "(python2-six, libx (= 1.2)",
+"out": [
+"(python2-six",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0), bar",
+"out": [
+"(>= 1.0)",
+"bar"
+]
+},
+{
+"in": ", (<2),((",
+"out": [
+"",
+"((",
+"(<2)"
+]
+},
+{
+"in": "(>= 1.0)    , foo(>= 1.0)foo",
+"out": [
+"(>= 1.0)",
+"foo(>= 1.0)foo"
+]
+},
+{
+"in": "(    ,baz-devel",
+"out": [
+"(",
+"baz-devel"
+]
+},
+{
+"in": "(<2)foo  python2-sixlibx (= 1.2)baz-devel",
+"out": [
+"baz-devel",
+"foo",
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "((, ",
+"out": [
+"",
+"(("
+]
+},
+{
+"in": "\t  python-gibaz-develpython-gipython-gi   ",
+"out": [
+"python-gibaz-develpython-gipython-gi"
+]
+},
+{
+"in": "python2-sixbar)",
+"out": [
+"python2-sixbar)"
+]
+},
+{
+"in": "python2-six\t\t)),,  ",
+"out": [
+"",
+"python2-six\t\t))"
+]
+},
+{
+"in": " bar\t)libx (= 1.2)baz-devel\t(<2)",
+"out": [
+")libx (= 1.2)",
+"bar",
+"baz-devel (<2)"
+]
+},
+{
+"in": "(<2),",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": ",baz-devel(libx (= 1.2), ,barbar",
+"out": [
+"",
+"barbar",
+"baz-devel(libx (= 1.2)"
+]
+},
+{
+"in": ") ",
+"out": [
+")"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "\tbaz-develpython2-six",
+"out": [
+"baz-develpython2-six"
+]
+},
+{
+"in": "libx (= 1.2) ",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "baz-devel\tpython-gifoo(<2)bar,",
+"out": [
+"",
+"baz-devel\tpython-gifoo(<2)bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ",,\t  ",
+"out": [
+""
+]
+},
+{
+"in": "\t(>= 1.0)python2-six(>= 1.0)(>= 1.0)baz-devel(\t",
+"out": [
+"baz-devel(",
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": "  bar(>= 1.0)",
+"out": [
+"bar (>= 1.0)"
+]
+},
+{
+"in": "(<2)barbarfoo)",
+"out": [
+"barbarfoo)"
+]
+},
+{
+"in": "\tperl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "baz-develfoofoo",
+"out": [
+"baz-develfoofoo"
+]
+},
+{
+"in": "  , (<2)",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "  perl5_032baz-devel",
+"out": [
+"perl5_032baz-devel"
+]
+},
+{
+"in": "((<2)((>= 1.0))  python2-six",
+"out": [
+")",
+"python27-six"
+]
+},
+{
+"in": ")  bar libx (= 1.2)\tfoo,",
+"out": [
+"",
+")  bar libx (= 1.2)\tfoo"
+]
+},
+{
+"in": "python-gi\tfoo",
+"out": [
+"foo",
+"python27-gi"
+]
+},
+{
+"in": "(<2))foo(<2)python2-sixpython2-sixfoopython-gi",
+"out": [
+")foo (<2)",
+"python2-sixpython2-sixfoopython-gi"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "foobarperl5_032,   ,python-gi",
+"out": [
+"",
+"foobarperl5_032",
+"python-gi"
+]
+},
+{
+"in": ")python2-six  , ,",
+"out": [
+"",
+")python2-six"
+]
+},
+{
+"in": "  python-gi  libx (= 1.2)libx (= 1.2)",
+"out": [
+"libx (= 1.2)",
+"python27-gi"
+]
+},
+{
+"in": "   foo)",
+"out": [
+"foo)"
+]
+},
+{
+"in": "(<2)  perl5_032python2-six,foo, ",
+"out": [
+"",
+"(<2)  perl5_032python2-six",
+"foo"
+]
+},
+{
+"in": "barpython-gi",
+"out": [
+"barpython-gi"
+]
+},
+{
+"in": "python2-six(<2)bar(,baz-devel)python-gi",
+"out": [
+"baz-devel)python-gi",
+"python2-six(<2)bar("
+]
+},
+{
+"in": "\t(foopython2-six(>= 1.0)\t",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gilibx (= 1.2)",
+"out": [
+"python-gilibx (= 1.2)"
+]
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": "libx (= 1.2), bar\t  ) python2-six",
+"out": [
+"bar\t  ) python2-six",
+"libx (= 1.2)"
+]
+},
+{
+"in": "perl5_032foo",
+"out": [
+"perl5_032foo"
+]
+},
+{
+"in": "baz-devel(foo  perl5_032,",
+"out": [
+"",
+"baz-devel(foo  perl5_032"
+]
+},
+{
+"in": "python2-six  (>= 1.0)\t",
+"out": [
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": "(<2)perl5_032perl5_032",
+"out": [
+"perl5_032perl5_032"
+]
+},
+{
+"in": "python2-six  python2-six\tbaz-develpython2-six",
+"out": [
+"baz-develpython2-six",
+"python27-six"
+]
+},
+{
+"in": "python-gipython-gipython-gilibx (= 1.2)libx (= 1.2)libx (= 1.2))bar",
+"out": [
+")bar",
+"libx (= 1.2)",
+"python-gipython-gipython-gilibx (= 1.2)"
+]
+},
+{
+"in": "python-gipython2-six",
+"out": [
+"python-gipython2-six"
+]
+},
+{
+"in": ",  (>= 1.0)foo    ",
+"out": [
+"",
+"(>= 1.0)foo"
+]
+},
+{
+"in": "python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "(>= 1.0)perl5_032baz-develbar,(foobaz-devel",
+"out": [
+"(>= 1.0)perl5_032baz-develbar",
+"(foobaz-devel"
+]
+},
+{
+"in": "perl5_032(",
+"out": [
+"perl5_032("
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  foopython-gi, (, ",
+"out": [
+"",
+"(",
+"foopython-gi"
+]
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "   bar(>= 1.0)python2-sixbarlibx (= 1.2)",
+"out": [
+"bar (>= 1.0)",
+"python2-sixbarlibx (= 1.2)"
+]
+},
+{
+"in": ", barfoo",
+"out": [
+"",
+"barfoo"
+]
+},
+{
+"in": "foo,python2-six",
+"out": [
+"foo",
+"python2-six"
+]
+},
+{
+"in": "baz-develbar  ",
+"out": [
+"baz-develbar"
+]
+},
+{
+"in": "foo\t, ",
+"out": [
+"",
+"foo"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "\t (<2)libx (= 1.2), bar",
+"out": [
+"(<2)libx (= 1.2)",
+"bar"
+]
+},
+{
+"in": "foofoo  ",
+"out": [
+"foofoo"
+]
+},
+{
+"in": "( baz-devel, , bar",
+"out": [
+"",
+"( baz-devel",
+"bar"
+]
+},
+{
+"in": "(",
+"out": []
+},
+{
+"in": ",  , baz-devel",
+"out": [
+"",
+"baz-devel"
+]
+},
+{
+"in": "\t()\t(>= 1.0)baz-develfoo",
+"out": [
+"baz-develfoo"
+]
+},
+{
+"in": "), ,",
+"out": [
+"",
+")"
+]
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": ")foo ",
+"out": [
+")foo"
+]
+},
+{
+"in": ", foopython2-six",
+"out": [
+"",
+"foopython2-six"
+]
+},
+{
+"in": "libx (= 1.2) )perl5_032(>= 1.0), python2-six",
+"out": [
+"libx (= 1.2) )perl5_032(>= 1.0)",
+"python2-six"
+]
+},
+{
+"in": "libx (= 1.2) ,",
+"out": [
+"",
+"libx (= 1.2)"
+]
+},
+{
+"in": " )bar",
+"out": [
+")bar"
+]
+},
+{
+"in": ", )barlibx (= 1.2)",
+"out": [
+"",
+")barlibx (= 1.2)"
+]
+},
+{
+"in": "perl5_032baz-devel",
+"out": [
+"perl5_032baz-devel"
+]
+},
+{
+"in": ",,perl5_032libx (= 1.2)perl5_032",
+"out": [
+"",
+"perl5_032libx (= 1.2)perl5_032"
+]
+},
+{
+"in": "libx (= 1.2)\t   perl5_032\t",
+"out": [
+"libx (= 1.2)",
+"perl5_032"
+]
+},
+{
+"in": ",(>= 1.0)(>= 1.0)python-gilibx (= 1.2)barpython2-six",
+"out": [
+"",
+"(>= 1.0)(>= 1.0)python-gilibx (= 1.2)barpython2-six"
+]
+},
+{
+"in": "libx (= 1.2))(>= 1.0)",
+"out": [
+") (>= 1.0)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(, ), (<2)(python-gi",
+"out": [
+"(",
+"(<2)(python-gi",
+")"
+]
+},
+{
+"in": "baz-devel(<2)foopython2-six  , baz-devel(<2)",
+"out": [
+"baz-devel(<2)",
+"baz-devel(<2)foopython2-six"
+]
+},
+{
+"in": "\t(<2))))perl5_032libx (= 1.2)\t",
+"out": [
+")))perl5_032libx (= 1.2)"
+]
+},
+{
+"in": ")python-gi   ",
+"out": [
+")python-gi"
+]
+},
+{
+"in": "  baz-devel)libx (= 1.2)(<2)",
+"out": [
+"baz-devel)libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0)\tperl5_032python-gi,bar",
+"out": [
+"(>= 1.0)\tperl5_032python-gi",
+"bar"
+]
+},
+{
+"in": "python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "((>= 1.0)",
+"out": []
+},
+{
+"in": "perl5_032(>= 1.0)python2-six\tpython2-sixperl5_032  ",
+"out": [
+"perl5_032 (>= 1.0)",
+"python2-sixperl5_032",
+"python27-six"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "python-gi(<2)python-gi),libx (= 1.2)(>= 1.0) ",
+"out": [
+"libx (= 1.2)(>= 1.0)",
+"python-gi(<2)python-gi)"
+]
+},
+{
+"in": "(<2)python-gi(<2)python-gi barperl5_032perl5_032",
+"out": [
+"barperl5_032perl5_032",
+"python27-gi"
+]
+},
+{
+"in": " barbaz-develpython2-six(<2)foobar",
+"out": [
+"barbaz-develpython2-six (<2)",
+"foobar"
+]
+},
+{
+"in": "foo(<2)(baz-develpython-gi, ",
+"out": [
+"",
+"foo(<2)(baz-develpython-gi"
+]
+},
+{
+"in": "barlibx (= 1.2)python-gi, ",
+"out": [
+"",
+"barlibx (= 1.2)python-gi"
+]
+},
+{
+"in": "bar\tbaz-develbar\t",
+"out": [
+"bar",
+"baz-develbar"
+]
+},
+{
+"in": "foobaz-devel(",
+"out": [
+"foobaz-devel("
+]
+},
+{
+"in": "foo((>= 1.0)libx (= 1.2)",
+"out": [
+"foo ((>= 1.0)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": " \t",
+"out": []
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "(>= 1.0)python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "python-gi(python-gipython2-six",
+"out": [
+"python-gi(python-gipython2-six"
+]
+},
+{
+"in": "perl5_032(>= 1.0) ",
+"out": [
+"perl5_032 (>= 1.0)"
+]
+},
+{
+"in": "\tfoofoo  libx (= 1.2)  ",
+"out": [
+"foofoo",
+"libx (= 1.2)"
+]
+},
+{
+"in": " bar(",
+"out": [
+"bar("
+]
+},
+{
+"in": "python2-six\tbarlibx (= 1.2)baz-devel\t  (<2)",
+"out": [
+"barlibx (= 1.2)",
+"baz-devel (<2)",
+"python27-six"
+]
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": " baz-devel , python2-six)",
+"out": [
+"baz-devel",
+"python2-six)"
+]
+},
+{
+"in": "python2-six\tpython2-six(<2)perl5_032\t  ",
+"out": [
+"perl5_032",
+"python2-six (<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(python-gi\t(<2)\t",
+"out": []
+},
+{
+"in": "(>= 1.0)bar\t(>= 1.0)perl5_032bar  ",
+"out": [
+"bar (>= 1.0)",
+"perl5_032bar"
+]
+},
+{
+"in": "perl5_032\t",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "libx (= 1.2)libx (= 1.2)  ",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "perl5_032 ",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "foopython2-six\tperl5_032",
+"out": [
+"foopython2-six",
+"perl5_032"
+]
+},
+{
+"in": "baz-develfoo\t",
+"out": [
+"baz-develfoo"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": ",bar(<2))foo(>= 1.0)",
+"out": [
+"",
+"bar(<2))foo(>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2)python-gi,,perl5_032",
+"out": [
+"",
+"libx (= 1.2)python-gi",
+"perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gi(<2)",
+"out": [
+"python-gi (<2)"
+]
+},
+{
+"in": ",  ",
+"out": [
+""
+]
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "(>= 1.0)), ,  ",
+"out": [
+"",
+"(>= 1.0))"
+]
+},
+{
+"in": "foo ,",
+"out": [
+"",
+"foo"
+]
+},
+{
+"in": "bar(>= 1.0)baz-devel\t",
+"out": [
+"bar (>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": "libx (= 1.2)foo)",
+"out": [
+"foo)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "bar,   libx (= 1.2), python-gi",
+"out": [
+"bar",
+"libx (= 1.2)",
+"python-gi"
+]
+},
+{
+"in": "bar\t\t",
+"out": [
+"bar"
+]
+},
+{
+"in": " baz-devel\t , (",
+"out": [
+"(",
+"baz-devel"
+]
+},
+{
+"in": "( python-gilibx (= 1.2)), ,",
+"out": [
+"",
+"( python-gilibx (= 1.2))"
+]
+},
+{
+"in": "\t\t",
+"out": []
+},
+{
+"in": "  libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": ", \tperl5_032\tbaz-devel",
+"out": [
+"",
+"perl5_032\tbaz-devel"
+]
+},
+{
+"in": "(foolibx (= 1.2)",
+"out": []
+},
+{
+"in": "baz-develpython2-six",
+"out": [
+"baz-develpython2-six"
+]
+},
+{
+"in": "\tperl5_032bar(>= 1.0)baz-develbaz-devel",
+"out": [
+"baz-develbaz-devel",
+"perl5_032bar (>= 1.0)"
+]
+},
+{
+"in": ",, (<2) \t,  perl5_032",
+"out": [
+"",
+"(<2)",
+"perl5_032"
+]
+},
+{
+"in": "python-gi((python2-six(<2)(<2)",
+"out": [
+"python-gi ((python2-six(<2)"
+]
+},
+{
+"in": "  baz-develbarbaz-devel,foo",
+"out": [
+"baz-develbarbaz-devel",
+"foo"
+]
+},
+{
+"in": "(<2)python2-sixfoo",
+"out": [
+"python2-sixfoo"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": ", (<2),",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": "\tpython2-sixfoo\t\tbaz-devellibx (= 1.2)\t",
+"out": [
+"baz-devellibx (= 1.2)",
+"python2-sixfoo"
+]
+},
+{
+"in": "(>= 1.0)foo)",
+"out": [
+"foo)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-sixbaz-devel",
+"out": [
+"python2-sixbaz-devel"
+]
+},
+{
+"in": "libx (= 1.2)baz-develbaz-devel,   foo",
+"out": [
+"foo",
+"libx (= 1.2)baz-develbaz-devel"
+]
+},
+{
+"in": "foo((<2)(>= 1.0))(",
+"out": [
+")(",
+"foo ((<2)"
+]
+},
+{
+"in": "\t, baz-devel  \t",
+"out": [
+"",
+"baz-devel"
+]
+},
+{
+"in": "baz-devel(>= 1.0)(<2)barbaz-devel\t(>= 1.0)baz-devel",
+"out": [
+"barbaz-devel (>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "python2-six\tbar",
+"out": [
+"bar",
+"python27-six"
+]
+},
+{
+"in": ",barbaz-develpython-gi",
+"out": [
+"",
+"barbaz-develpython-gi"
+]
+},
+{
+"in": "\tfooperl5_032(<2)(>= 1.0)\t(<2)",
+"out": [
+"fooperl5_032 (<2)"
+]
+},
+{
+"in": "python2-six)",
+"out": [
+"python2-six)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\t, (",
+"out": [
+"",
+"("
+]
+},
+{
+"in": "python-gi(<2)  (bar",
+"out": [
+"python-gi (<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": ",baz-devel(",
+"out": [
+"",
+"baz-devel("
+]
+},
+{
+"in": ")libx (= 1.2)((>= 1.0)(<2),(",
+"out": [
+"(",
+")libx (= 1.2)((>= 1.0)(<2)"
+]
+},
+{
+"in": "libx (= 1.2)python2-six,)  ",
+"out": [
+")",
+"libx (= 1.2)python2-six"
+]
+},
+{
+"in": "perl5_032,\t",
+"out": [
+"",
+"perl5_032"
+]
+},
+{
+"in": "  baz-develperl5_032 ",
+"out": [
+"baz-develperl5_032"
+]
+},
+{
+"in": "foo(<2) ",
+"out": [
+"foo (<2)"
+]
+},
+{
+"in": "python2-sixlibx (= 1.2)perl5_032",
+"out": [
+"perl5_032",
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": "python-gibarlibx (= 1.2)python-gi, , baz-devel\t",
+"out": [
+"",
+"baz-devel",
+"python-gibarlibx (= 1.2)python-gi"
+]
+},
+{
+"in": "baz-develbarpython-giperl5_032libx (= 1.2)",
+"out": [
+"baz-develbarpython-giperl5_032libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "    (>= 1.0)foo,python2-six",
+"out": [
+"(>= 1.0)foo",
+"python2-six"
+]
+},
+{
+"in": "(perl5_032",
+"out": []
+},
+{
+"in": "baz-devel\tlibx (= 1.2)foo",
+"out": [
+"baz-devel",
+"foo",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python-gi, python2-six",
+"out": [
+"python-gi",
+"python2-six"
+]
+},
+{
+"in": "(>= 1.0), , , python-gi",
+"out": [
+"",
+"(>= 1.0)",
+"python-gi"
+]
+},
+{
+"in": "  (>= 1.0)",
+"out": []
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "(<2)(>= 1.0)python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "libx (= 1.2)(,(baz-devel)",
+"out": [
+"(baz-devel)",
+"libx (= 1.2)("
+]
+},
+{
+"in": "libx (= 1.2)(\t",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": " foo  (>= 1.0)python-gipython-gi,python-gi",
+"out": [
+"foo  (>= 1.0)python-gipython-gi",
+"python-gi"
+]
+},
+{
+"in": " baz-develbaz-devel",
+"out": [
+"baz-develbaz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)python-giperl5_032barfoo(<2)foo",
+"out": [
+"foo",
+"python-giperl5_032barfoo (<2)"
+]
+},
+{
+"in": "baz-devel)(>= 1.0)",
+"out": [
+"baz-devel) (>= 1.0)"
+]
+},
+{
+"in": "python2-six(perl5_032  libx (= 1.2)python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "python-gipython-gi(>= 1.0)",
+"out": [
+"python-gipython-gi (>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0)(<2)python-gi(<2)(>= 1.0)(>= 1.0),)",
+"out": [
+"(>= 1.0)(<2)python-gi(<2)(>= 1.0)(>= 1.0)",
+")"
+]
+},
+{
+"in": "baz-develperl5_032(>= 1.0)(>= 1.0)perl5_032, ,, ",
+"out": [
+"",
+"baz-develperl5_032(>= 1.0)(>= 1.0)perl5_032"
+]
+},
+{
+"in": ")  (>= 1.0)(<2)()",
+"out": [
+") (>= 1.0)"
+]
+},
+{
+"in": "  (>= 1.0)baz-develbaz-develbaz-devel",
+"out": [
+"baz-develbaz-develbaz-devel"
+]
+},
+{
+"in": "\tperl5_032python2-sixlibx (= 1.2)foo",
+"out": [
+"foo",
+"perl5_032python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": "foobar),perl5_032",
+"out": [
+"foobar)",
+"perl5_032"
+]
+},
+{
+"in": "(<2)python2-six)python-gi,",
+"out": [
+"",
+"(<2)python2-six)python-gi"
+]
+},
+{
+"in": "python-gi\tfoo(foo, (<2)",
+"out": [
+"(<2)",
+"python-gi\tfoo(foo"
+]
+},
+{
+"in": "(  foopython-gibar ",
+"out": [
+"foopython-gibar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032baz-develbaz-develpython-gibaz-develpython2-six",
+"out": [
+"perl5_032baz-develbaz-develpython-gibaz-develpython2-six"
+]
+},
+{
+"in": "\tpython2-sixlibx (= 1.2)",
+"out": [
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": "baz-devel, python2-sixfoo",
+"out": [
+"baz-devel",
+"python2-sixfoo"
+]
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "\tlibx (= 1.2), ",
+"out": [
+"",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "bar(",
+"out": [
+"bar("
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ")python-gi  baz-devel,, libx (= 1.2)",
+"out": [
+"",
+")python-gi  baz-devel",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python-gibaz-devel)python-gi",
+"out": [
+"python-gibaz-devel)python-gi"
+]
+},
+{
+"in": ", ,\t(",
+"out": [
+"",
+"("
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "bar\t)\t  (>= 1.0)))",
+"out": [
+") (>= 1.0)",
+"))",
+"bar"
+]
+},
+{
+"in": "baz-develbaz-devel    barbaz-develfoolibx (= 1.2)",
+"out": [
+"barbaz-develfoolibx (= 1.2)",
+"baz-develbaz-devel"
+]
+},
+{
+"in": ", perl5_032,\t",
+"out": [
+"",
+"perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)python-gibarbar,  ",
+"out": [
+"",
+"(<2)python-gibarbar"
+]
+},
+{
+"in": "perl5_032baz-devel",
+"out": [
+"perl5_032baz-devel"
+]
+},
+{
+"in": "perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "python-gi  , \t(,",
+"out": [
+"",
+"(",
+"python-gi"
+]
+},
+{
+"in": "python-gi(<2))",
+"out": [
+")",
+"python-gi (<2)"
+]
+},
+{
+"in": "\t)python2-six\t(bar(>= 1.0)",
+"out": [
+")python2-six (bar(>= 1.0)"
+]
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-sixpython-gi, , perl5_032",
+"out": [
+"",
+"perl5_032",
+"python2-sixpython-gi"
+]
+},
+{
+"in": ",python-gi, python-gi",
+"out": [
+"",
+"python-gi"
+]
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "barpython2-six),(>= 1.0)(>= 1.0)perl5_032",
+"out": [
+"(>= 1.0)(>= 1.0)perl5_032",
+"barpython2-six)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ")python2-sixfoo  ",
+"out": [
+")python2-sixfoo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032python-giperl5_032\t",
+"out": [
+"perl5_032python-giperl5_032"
+]
+},
+{
+"in": "\t(<2)\tpython2-sixperl5_032  , ",
+"out": [
+"",
+"(<2)\tpython2-sixperl5_032"
+]
+},
+{
+"in": ") bar(()(>= 1.0)",
+"out": [
+")",
+"bar (()"
+]
+},
+{
+"in": ", ((libx (= 1.2)(>= 1.0)  ",
+"out": [
+"",
+"((libx (= 1.2)(>= 1.0)"
+]
+},
+{
+"in": "(<2), bar   libx (= 1.2)",
+"out": [
+"(<2)",
+"bar   libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "foolibx (= 1.2),foo\t ",
+"out": [
+"foo",
+"foolibx (= 1.2)"
+]
+},
+{
+"in": "barperl5_032libx (= 1.2)libx (= 1.2)python2-six",
+"out": [
+"barperl5_032libx (= 1.2)",
+"libx (= 1.2)",
+"python27-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "foo  perl5_032",
+"out": [
+"foo",
+"perl5_032"
+]
+},
+{
+"in": "python2-six  perl5_032(<2)\tbar(>= 1.0)baz-devel",
+"out": [
+"bar (>= 1.0)",
+"baz-devel",
+"perl5_032 (<2)",
+"python27-six"
+]
+},
+{
+"in": "  fooperl5_032python-gibar(,",
+"out": [
+"",
+"fooperl5_032python-gibar("
+]
+},
+{
+"in": "(,python-gibar  baz-devel",
+"out": [
+"(",
+"python-gibar  baz-devel"
+]
+},
+{
+"in": "python2-six)  ,barfooperl5_032)",
+"out": [
+"barfooperl5_032)",
+"python2-six)"
+]
+},
+{
+"in": "\tpython2-six(>= 1.0)python-gibaz-devellibx (= 1.2)),",
+"out": [
+"",
+"python2-six(>= 1.0)python-gibaz-devellibx (= 1.2))"
+]
+},
+{
+"in": ",\t(,  python2-six(",
+"out": [
+"",
+"(",
+"python2-six("
+]
+},
+{
+"in": "foo,, python2-sixlibx (= 1.2)(>= 1.0))foo",
+"out": [
+"",
+"foo",
+"python2-sixlibx (= 1.2)(>= 1.0))foo"
+]
+},
+{
+"in": "(<2)( (<2)(",
+"out": []
+},
+{
+"in": "python-gi)python2-sixlibx (= 1.2)foo",
+"out": [
+"foo",
+"python-gi)python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": "perl5_032fooperl5_032",
+"out": [
+"perl5_032fooperl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032foopython2-six((>= 1.0))",
+"out": [
+")",
+"perl5_032foopython2-six ((>= 1.0)"
+]
+},
+{
+"in": "baz-develfoofoo)  perl5_032libx (= 1.2)",
+"out": [
+"baz-develfoofoo)",
+"perl5_032libx (= 1.2)"
+]
+},
+{
+"in": "libx (= 1.2))",
+"out": [
+")",
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "barperl5_032,\t ",
+"out": [
+"",
+"barperl5_032"
+]
+},
+{
+"in": ", python2-six,)foofoo",
+"out": [
+"",
+")foofoo",
+"python2-six"
+]
+},
+{
+"in": "bar)baz-devel(perl5_032",
+"out": [
+"bar)baz-devel(perl5_032"
+]
+},
+{
+"in": "python-gi\t,python2-sixlibx (= 1.2)",
+"out": [
+"python-gi",
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": ", \t",
+"out": [
+""
+]
+},
+{
+"in": "\tfoo(>= 1.0)(>= 1.0)foo",
+"out": [
+"foo"
+]
+},
+{
+"in": " baz-devel(bar, ,",
+"out": [
+"",
+"baz-devel(bar"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": ", (foo",
+"out": [
+"",
+"(foo"
+]
+},
+{
+"in": ", perl5_032baz-develpython2-six,libx (= 1.2))",
+"out": [
+"",
+"libx (= 1.2))",
+"perl5_032baz-develpython2-six"
+]
+},
+{
+"in": ", , (<2)  , ",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": "python-gilibx (= 1.2)foo, libx (= 1.2)",
+"out": [
+"libx (= 1.2)",
+"python-gilibx (= 1.2)foo"
+]
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "libx (= 1.2)python-gi(>= 1.0)bar",
+"out": [
+"bar",
+"libx (= 1.2)",
+"python-gi (>= 1.0)"
+]
+},
+{
+"in": "foopython-gi",
+"out": [
+"foopython-gi"
+]
+},
+{
+"in": "python2-six((\tpython-gi(>= 1.0)(perl5_032",
+"out": [
+"python2-six ((\tpython-gi(>= 1.0)"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "(<2)foobarbaz-devel(<2)libx (= 1.2)(",
+"out": [
+"foobarbaz-devel (<2)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "  ,",
+"out": [
+""
+]
+},
+{
+"in": "barfooperl5_032 (<2))perl5_032",
+"out": [
+")perl5_032",
+"barfooperl5_032 (<2)"
+]
+},
+{
+"in": "(>= 1.0)(",
+"out": []
+},
+{
+"in": "barperl5_032   (python2-six, , ",
+"out": [
+"",
+"barperl5_032   (python2-six"
+]
+},
+{
+"in": "baz-develpython-gi",
+"out": [
+"baz-develpython-gi"
+]
+},
+{
+"in": "perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2))(>= 1.0)  \tfoo",
+"out": [
+") (>= 1.0)",
+"foo"
+]
+},
+{
+"in": "(python2-sixbaz-devellibx (= 1.2)python-gi\t(",
+"out": [
+"python-gi ("
+]
+},
+{
+"in": "\tfoofoopython-gipython-gi",
+"out": [
+"foofoopython-gipython-gi"
+]
+},
+{
+"in": ",(>= 1.0)   , (>= 1.0)python-gi(<2)",
+"out": [
+"",
+"(>= 1.0)",
+"(>= 1.0)python-gi(<2)"
+]
+},
+{
+"in": "baz-develfoofoo\tlibx (= 1.2)",
+"out": [
+"baz-develfoofoo",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0),,perl5_032),(>= 1.0)python-gi",
+"out": [
+"",
+"(>= 1.0)",
+"(>= 1.0)python-gi",
+"perl5_032)"
+]
+},
+{
+"in": "(baz-devel",
+"out": []
+},
+{
+"in": "foo(>= 1.0)",
+"out": [
+"foo (>= 1.0)"
+]
+},
+{
+"in": "(\tbar(>= 1.0), (",
+"out": [
+"(",
+"(\tbar(>= 1.0)"
+]
+},
+{
+"in": "  perl5_032barbarperl5_032python-gi",
+"out": [
+"perl5_032barbarperl5_032python-gi"
+]
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " ,",
+"out": [
+""
+]
+},
+{
+"in": "\t    (perl5_032(<2)foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "(<2)  , baz-devel(>= 1.0)",
+"out": [
+"(<2)",
+"baz-devel(>= 1.0)"
+]
+},
+{
+"in": "python-gi ,python-gi,\t(<2)  ",
+"out": [
+"(<2)",
+"python-gi"
+]
+},
+{
+"in": "foopython-gifoo",
+"out": [
+"foopython-gifoo"
+]
+},
+{
+"in": ")(>= 1.0) )barlibx (= 1.2)baz-devel",
+"out": [
+") (>= 1.0)",
+")barlibx (= 1.2)",
+"baz-devel"
+]
+},
+{
+"in": "fooperl5_032 ,  (",
+"out": [
+"(",
+"fooperl5_032"
+]
+},
+{
+"in": "))(<2)python2-sixbaz-devel",
+"out": [
+")) (<2)",
+"python2-sixbaz-devel"
+]
+},
+{
+"in": "(<2), baz-develperl5_032",
+"out": [
+"(<2)",
+"baz-develperl5_032"
+]
+},
+{
+"in": "  \t  (python-gi",
+"out": []
+},
+{
+"in": ",foo ),perl5_032  ",
+"out": [
+"",
+"foo )",
+"perl5_032"
+]
+},
+{
+"in": "bar(>= 1.0)(<2)fooperl5_032foo(<2), ",
+"out": [
+"",
+"bar(>= 1.0)(<2)fooperl5_032foo(<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "((<2)barbar",
+"out": [
+"barbar"
+]
+},
+{
+"in": " barlibx (= 1.2)baz-develpython-gipython-gibaz-devel)",
+"out": [
+"barlibx (= 1.2)",
+"baz-develpython-gipython-gibaz-devel)"
+]
+},
+{
+"in": "\tbaz-devel, \t)",
+"out": [
+")",
+"baz-devel"
+]
+},
+{
+"in": "baz-devel(>= 1.0)(<2)libx (= 1.2)\t",
+"out": [
+"baz-devel (>= 1.0)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python2-six  (>= 1.0)",
+"out": [
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": ",(<2))(<2)(>= 1.0)bar, (",
+"out": [
+"",
+"(",
+"(<2))(<2)(>= 1.0)bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six(  ",
+"out": [
+"python2-six("
+]
+},
+{
+"in": "( perl5_032(>= 1.0)",
+"out": []
+},
+{
+"in": "perl5_032)(",
+"out": [
+"perl5_032)("
+]
+},
+{
+"in": ",barpython2-six",
+"out": [
+"",
+"barpython2-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(bar, (,foo(<2)(<2)",
+"out": [
+"(",
+"(bar",
+"foo(<2)(<2)"
+]
+},
+{
+"in": "\t\t, ,(<2)\tpython2-six",
+"out": [
+"",
+"(<2)\tpython2-six"
+]
+},
+{
+"in": "\tbaz-devel  foopython2-six)",
+"out": [
+"baz-devel",
+"foopython2-six)"
+]
+},
+{
+"in": "baz-devel(<2) (>= 1.0)\t    foo",
+"out": [
+"baz-devel (<2)",
+"foo"
+]
+},
+{
+"in": "  perl5_032,perl5_032    ",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": ",(>= 1.0)perl5_032(>= 1.0))",
+"out": [
+"",
+"(>= 1.0)perl5_032(>= 1.0))"
+]
+},
+{
+"in": "libx (= 1.2),\tpython2-sixfoo",
+"out": [
+"libx (= 1.2)",
+"python2-sixfoo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "  )\t(  ",
+"out": [
+") ("
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2)foo",
+"out": [
+"foo",
+"libx (= 1.2)"
+]
+},
+{
+"in": ",      ,(, )",
+"out": [
+"",
+"(",
+")"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "bar), (>= 1.0)",
+"out": [
+"(>= 1.0)",
+"bar)"
+]
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": ", baz-develpython-gi",
+"out": [
+"",
+"baz-develpython-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ", ,\tbarfoofoo ",
+"out": [
+"",
+"barfoofoo"
+]
+},
+{
+"in": "(>= 1.0)perl5_032  baz-develfoo  ",
+"out": [
+"baz-develfoo",
+"perl5_032"
+]
+},
+{
+"in": "python-gi,\t (>= 1.0)(>= 1.0)(>= 1.0)",
+"out": [
+"(>= 1.0)(>= 1.0)(>= 1.0)",
+"python-gi"
+]
+},
+{
+"in": "\tbar",
+"out": [
+"bar"
+]
+},
+{
+"in": ", ( foo",
+"out": [
+"",
+"( foo"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "(python-gi ,",
+"out": [
+"",
+"(python-gi"
+]
+},
+{
+"in": "python-gi  (>= 1.0)(<2)libx (= 1.2),",
+"out": [
+"",
+"python-gi  (>= 1.0)(<2)libx (= 1.2)"
+]
+},
+{
+"in": "barpython-gi   (>= 1.0) ",
+"out": [
+"barpython-gi (>= 1.0)"
+]
+},
+{
+"in": ",baz-devel\t, ,python2-six",
+"out": [
+"",
+"baz-devel",
+"python2-six"
+]
+},
+{
+"in": "libx (= 1.2)python2-sixbarperl5_032, \tlibx (= 1.2)bar",
+"out": [
+"libx (= 1.2)bar",
+"libx (= 1.2)python2-sixbarperl5_032"
+]
+},
+{
+"in": "perl5_032 )python2-six\t",
+"out": [
+")python2-six",
+"perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032bar,) perl5_032",
+"out": [
+") perl5_032",
+"perl5_032bar"
+]
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\t\t)(>= 1.0)",
+"out": [
+") (>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0))perl5_032(<2)(foobaz-develperl5_032",
+"out": [
+")perl5_032 (<2)"
+]
+},
+{
+"in": "\t  baz-devel, (<2)",
+"out": [
+"(<2)",
+"baz-devel"
+]
+},
+{
+"in": ")bar   libx (= 1.2)",
+"out": [
+")bar",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0)fooperl5_032foobar)(>= 1.0)(>= 1.0)",
+"out": [
+"fooperl5_032foobar) (>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gibaz-develbaz-develfoo(>= 1.0)perl5_032perl5_032(",
+"out": [
+"perl5_032perl5_032(",
+"python-gibaz-develbaz-develfoo (>= 1.0)"
+]
+},
+{
+"in": "\t, ( python-gi)",
+"out": [
+"",
+"( python-gi)"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "(,foo(<2) ",
+"out": [
+"(",
+"foo(<2)"
+]
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": ",foo  libx (= 1.2)python2-six,)",
+"out": [
+"",
+")",
+"foo  libx (= 1.2)python2-six"
+]
+},
+{
+"in": "((>= 1.0)(<2), ",
+"out": [
+"",
+"((>= 1.0)(<2)"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": ", python-gi, \t",
+"out": [
+"",
+"python-gi"
+]
+},
+{
+"in": ")foolibx (= 1.2)baz-devel(>= 1.0)python2-six)",
+"out": [
+")foolibx (= 1.2)",
+"baz-devel (>= 1.0)",
+"python2-six)"
+]
+},
+{
+"in": "baz-devel\tbaz-devellibx (= 1.2) (>= 1.0)(",
+"out": [
+"baz-devel",
+"baz-devellibx (= 1.2)"
+]
+},
+{
+"in": "bar,  ",
+"out": [
+"",
+"bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six(<2)   ,(<2)(<2)",
+"out": [
+"(<2)(<2)",
+"python2-six(<2)"
+]
+},
+{
+"in": "barperl5_032foo(\t, ",
+"out": [
+"",
+"barperl5_032foo("
+]
+},
+{
+"in": " libx (= 1.2))foo",
+"out": [
+")foo",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python2-sixperl5_032foo( bar,",
+"out": [
+"",
+"python2-sixperl5_032foo( bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)baz-develpython-gibaz-devel",
+"out": [
+"baz-develpython-gibaz-devel"
+]
+},
+{
+"in": ", (<2)bar(<2)) )",
+"out": [
+"",
+"(<2)bar(<2)) )"
+]
+},
+{
+"in": "foo, , ",
+"out": [
+"",
+"foo"
+]
+},
+{
+"in": ",",
+"out": [
+""
+]
+},
+{
+"in": ", (<2)(<2)python-gi",
+"out": [
+"",
+"(<2)(<2)python-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "barlibx (= 1.2)",
+"out": [
+"barlibx (= 1.2)"
+]
+},
+{
+"in": "bar(<2))(",
+"out": [
+")(",
+"bar (<2)"
+]
+},
+{
+"in": ",, ",
+"out": [
+""
+]
+},
+{
+"in": "perl5_032,,bar",
+"out": [
+"",
+"bar",
+"perl5_032"
+]
+},
+{
+"in": ", foobaz-devel",
+"out": [
+"",
+"foobaz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\tperl5_032(>= 1.0)python2-six (python-gi",
+"out": [
+"perl5_032 (>= 1.0)",
+"python2-six (python-gi"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "python-gi, ",
+"out": [
+"",
+"python-gi"
+]
+},
+{
+"in": "() python2-sixlibx (= 1.2)(<2)python-gi",
+"out": [
+"python2-sixlibx (= 1.2)",
+"python27-gi"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": " bar, perl5_032(>= 1.0) ",
+"out": [
+"bar",
+"perl5_032(>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0)\tfoobarlibx (= 1.2)python-gipython-gifoo",
+"out": [
+"foobarlibx (= 1.2)",
+"python-gipython-gifoo"
+]
+},
+{
+"in": "libx (= 1.2)libx (= 1.2)libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six, python2-six(,  \t(",
+"out": [
+"(",
+"python2-six",
+"python2-six("
+]
+},
+{
+"in": "foo, barfoo(<2)python2-sixfoo(<2)",
+"out": [
+"barfoo(<2)python2-sixfoo(<2)",
+"foo"
+]
+},
+{
+"in": "foo \t,",
+"out": [
+"",
+"foo"
+]
+},
+{
+"in": "barfoo(<2)(>= 1.0)bar",
+"out": [
+"bar",
+"barfoo (<2)"
+]
+},
+{
+"in": "\t(<2)",
+"out": []
+},
+{
+"in": "python-gipython-gi, baz-devel, baz-devel(>= 1.0)",
+"out": [
+"baz-devel",
+"baz-devel(>= 1.0)",
+"python-gipython-gi"
+]
+},
+{
+"in": "libx (= 1.2)(>= 1.0)(,python2-six\tbaz-devel",
+"out": [
+"libx (= 1.2)(>= 1.0)(",
+"python2-six\tbaz-devel"
+]
+},
+{
+"in": ", \t",
+"out": [
+""
+]
+},
+{
+"in": "libx (= 1.2)libx (= 1.2)(<2)(<2) ",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "perl5_032foo",
+"out": [
+"perl5_032foo"
+]
+},
+{
+"in": " perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "(<2)perl5_032barperl5_032(",
+"out": [
+"perl5_032barperl5_032("
+]
+},
+{
+"in": "((>= 1.0)bar , libx (= 1.2)\t",
+"out": [
+"((>= 1.0)bar",
+"libx (= 1.2)"
+]
+},
+{
+"in": ", barbaz-devel",
+"out": [
+"",
+"barbaz-devel"
+]
+},
+{
+"in": "foo\t\tbar(, ,python2-six",
+"out": [
+"",
+"foo\t\tbar(",
+"python2-six"
+]
+},
+{
+"in": ", foopython-gipython2-six",
+"out": [
+"",
+"foopython-gipython2-six"
+]
+},
+{
+"in": "\t ",
+"out": []
+},
+{
+"in": "(<2)python2-six ",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "((>= 1.0)  \tperl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "\t(<2)  (",
+"out": []
+},
+{
+"in": ", (>= 1.0)libx (= 1.2)foo  libx (= 1.2)(>= 1.0)python-gi",
+"out": [
+"",
+"(>= 1.0)libx (= 1.2)foo  libx (= 1.2)(>= 1.0)python-gi"
+]
+},
+{
+"in": ", libx (= 1.2)\tbaz-devel )",
+"out": [
+"",
+"libx (= 1.2)\tbaz-devel )"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "baz-develperl5_032  bar(<2)),   ",
+"out": [
+"",
+"baz-develperl5_032  bar(<2))"
+]
+},
+{
+"in": "python2-six(,, python-gi, ",
+"out": [
+"",
+"python-gi",
+"python2-six("
+]
+},
+{
+"in": "foofoo,\t\t(>= 1.0)bar",
+"out": [
+"(>= 1.0)bar",
+"foofoo"
+]
+},
+{
+"in": "(\tpython2-sixbar\t ",
+"out": [
+"python2-sixbar"
+]
+},
+{
+"in": "bar  ",
+"out": [
+"bar"
+]
+},
+{
+"in": ",(>= 1.0), )  ,libx (= 1.2))",
+"out": [
+"",
+"(>= 1.0)",
+")",
+"libx (= 1.2))"
+]
+},
+{
+"in": "foo(bar\tpython-gi",
+"out": [
+"foo(bar",
+"python27-gi"
+]
+},
+{
+"in": "(<2)\t",
+"out": []
+},
+{
+"in": ")bar",
+"out": [
+")bar"
+]
+},
+{
+"in": ",  libx (= 1.2)(>= 1.0)",
+"out": [
+"",
+"libx (= 1.2)(>= 1.0)"
+]
+},
+{
+"in": "(<2)(>= 1.0) (libx (= 1.2)perl5_032baz-devel",
+"out": [
+"perl5_032baz-devel"
+]
+},
+{
+"in": " \t(>= 1.0)foofoobarpython2-six",
+"out": [
+"foofoobarpython2-six"
+]
+},
+{
+"in": "(",
+"out": []
+},
+{
+"in": ",,python-gibarbar(",
+"out": [
+"",
+"python-gibarbar("
+]
+},
+{
+"in": ",  ",
+"out": [
+""
+]
+},
+{
+"in": "\t,fooperl5_032",
+"out": [
+"",
+"fooperl5_032"
+]
+},
+{
+"in": "python2-six(>= 1.0)(\t",
+"out": [
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": "\t((libx (= 1.2)",
+"out": []
+},
+{
+"in": "libx (= 1.2)),)python-gi(>= 1.0)bar,",
+"out": [
+"",
+")python-gi(>= 1.0)bar",
+"libx (= 1.2))"
+]
+},
+{
+"in": ", \t, ,perl5_032perl5_032baz-devel",
+"out": [
+"",
+"perl5_032perl5_032baz-devel"
+]
+},
+{
+"in": "python2-six(>= 1.0)(<2)python2-sixperl5_032, (",
+"out": [
+"(",
+"python2-six(>= 1.0)(<2)python2-sixperl5_032"
+]
+},
+{
+"in": "python-gi)  (  \t , ",
+"out": [
+"",
+"python-gi)  ("
+]
+},
+{
+"in": "(<2)(python2-sixfoo",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": ", , python2-six, , baz-devel(>= 1.0)",
+"out": [
+"",
+"baz-devel(>= 1.0)",
+"python2-six"
+]
+},
+{
+"in": ", , perl5_032(>= 1.0)foo",
+"out": [
+"",
+"perl5_032(>= 1.0)foo"
+]
+},
+{
+"in": "perl5_032perl5_032(>= 1.0)(<2), ",
+"out": [
+"",
+"perl5_032perl5_032(>= 1.0)(<2)"
+]
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "perl5_032(<2)python-gi  python-giperl5_032(<2)",
+"out": [
+"perl5_032 (<2)",
+"python-giperl5_032 (<2)",
+"python27-gi"
+]
+},
+{
+"in": "baz-develpython2-six, \tpython2-sixbar",
+"out": [
+"baz-develpython2-six",
+"python2-sixbar"
+]
+},
+{
+"in": "(<2)perl5_032perl5_032 , ,python-gi ",
+"out": [
+"",
+"(<2)perl5_032perl5_032",
+"python-gi"
+]
+},
+{
+"in": ")baz-devel\tpython2-six\t barpython-gi",
+"out": [
+")baz-devel",
+"barpython-gi",
+"python27-six"
+]
+},
+{
+"in": "  perl5_032  baz-devel",
+"out": [
+"baz-devel",
+"perl5_032"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "baz-develperl5_032baz-devellibx (= 1.2))",
+"out": [
+")",
+"baz-develperl5_032baz-devellibx (= 1.2)"
+]
+},
+{
+"in": "barpython-gi,",
+"out": [
+"",
+"barpython-gi"
+]
+},
+{
+"in": "foo(baz-devel",
+"out": [
+"foo(baz-devel"
+]
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "(>= 1.0)(<2)\t )",
+"out": [
+")"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2) ,libx (= 1.2), , \t(>= 1.0)",
+"out": [
+"",
+"(>= 1.0)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2)libx (= 1.2)(<2)baz-devel",
+"out": [
+"baz-devel",
+"libx (= 1.2)"
+]
+},
+{
+"in": "\tperl5_032\t",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "libx (= 1.2), baz-devel(>= 1.0)()perl5_032python-gi",
+"out": [
+"baz-devel(>= 1.0)()perl5_032python-gi",
+"libx (= 1.2)"
+]
+},
+{
+"in": "foo,perl5_032, (<2)",
+"out": [
+"(<2)",
+"foo",
+"perl5_032"
+]
+},
+{
+"in": "(python2-six, python2-sixlibx (= 1.2)",
+"out": [
+"(python2-six",
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": "python2-sixpython2-sixbar(>= 1.0)",
+"out": [
+"python2-sixpython2-sixbar (>= 1.0)"
+]
+},
+{
+"in": "  libx (= 1.2)python-gi(",
+"out": [
+"libx (= 1.2)",
+"python-gi("
+]
+},
+{
+"in": "\t(<2)\tbaz-devel(<2)baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "libx (= 1.2)fooperl5_032 ",
+"out": [
+"fooperl5_032",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(<2)(<2))python-gipython-gi,(<2)",
+"out": [
+"(<2)",
+"(<2)(<2))python-gipython-gi"
+]
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "(perl5_032perl5_032python2-sixbar",
+"out": []
+},
+{
+"in": "python-gilibx (= 1.2)  foofoo",
+"out": [
+"foofoo",
+"python-gilibx (= 1.2)"
+]
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": "libx (= 1.2)foo",
+"out": [
+"foo",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(<2)\t (python2-six",
+"out": []
+},
+{
+"in": "baz-devel)baz-devel",
+"out": [
+"baz-devel)baz-devel"
+]
+},
+{
+"in": "perl5_032(libx (= 1.2)bar",
+"out": [
+"bar",
+"perl5_032 (libx (= 1.2)"
+]
+},
+{
+"in": ")baz-devel  (>= 1.0)(<2), ",
+"out": [
+"",
+")baz-devel  (>= 1.0)(<2)"
+]
+},
+{
+"in": "((<2),python2-sixperl5_032baz-devel",
+"out": [
+"((<2)",
+"python2-sixperl5_032baz-devel"
+]
+},
+{
+"in": "python2-sixperl5_032(<2)perl5_032 ",
+"out": [
+"perl5_032",
+"python2-sixperl5_032 (<2)"
+]
+},
+{
+"in": " , bar  fooperl5_032",
+"out": [
+"",
+"bar  fooperl5_032"
+]
+},
+{
+"in": "(>= 1.0)foopython2-sixpython2-sixbar",
+"out": [
+"foopython2-sixpython2-sixbar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(\tperl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "baz-devel(<2)",
+"out": [
+"baz-devel (<2)"
+]
+},
+{
+"in": ")(>= 1.0),python-gi, ",
+"out": [
+"",
+")(>= 1.0)",
+"python-gi"
+]
+},
+{
+"in": "python-gi  baz-develpython-gifoo)\t",
+"out": [
+"baz-develpython-gifoo)",
+"python27-gi"
+]
+},
+{
+"in": "  )(,  ",
+"out": [
+"",
+")("
+]
+},
+{
+"in": "baz-develpython-gipython2-sixbaz-develfoo",
+"out": [
+"baz-develpython-gipython2-sixbaz-develfoo"
+]
+},
+{
+"in": ")\tbar",
+"out": [
+")",
+"bar"
+]
+},
+{
+"in": "bar  baz-devel(>= 1.0)perl5_032",
+"out": [
+"bar",
+"baz-devel (>= 1.0)",
+"perl5_032"
+]
+},
+{
+"in": "baz-develperl5_032\tpython2-six,",
+"out": [
+"",
+"baz-develperl5_032\tpython2-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gi ( )baz-devel",
+"out": [
+"baz-devel",
+"python-gi ( )"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  python2-sixperl5_032",
+"out": [
+"python2-sixperl5_032"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": ")perl5_032, (",
+"out": [
+"(",
+")perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "(<2)python-gi, (<2)libx (= 1.2)(<2)python-gi",
+"out": [
+"(<2)libx (= 1.2)(<2)python-gi",
+"(<2)python-gi"
+]
+},
+{
+"in": "(<2) bar( (>= 1.0)baz-devel\t",
+"out": [
+"bar ( (>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": "   (<2),, libx (= 1.2)",
+"out": [
+"",
+"(<2)",
+"libx (= 1.2)"
+]
+},
+{
+"in": ",python-gipython2-six",
+"out": [
+"",
+"python-gipython2-six"
+]
+},
+{
+"in": "), ",
+"out": [
+"",
+")"
+]
+},
+{
+"in": "python2-six(<2)\t, ",
+"out": [
+"",
+"python2-six(<2)"
+]
+},
+{
+"in": ", (>= 1.0)(",
+"out": [
+"",
+"(>= 1.0)("
+]
+},
+{
+"in": "\t(<2)(<2)  ",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2) )baz-develbaz-devel(>= 1.0)",
+"out": [
+")baz-develbaz-devel (>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032,, )",
+"out": [
+"",
+")",
+"perl5_032"
+]
+},
+{
+"in": "(<2)(>= 1.0), foo",
+"out": [
+"(<2)(>= 1.0)",
+"foo"
+]
+},
+{
+"in": "python2-sixbaz-devel)perl5_032 perl5_032baz-devel",
+"out": [
+"perl5_032baz-devel",
+"python2-sixbaz-devel)perl5_032"
+]
+},
+{
+"in": "perl5_032 \t)  libx (= 1.2)(",
+"out": [
+")",
+"libx (= 1.2)",
+"perl5_032"
+]
+},
+{
+"in": ", baz-devel) baz-devel  bar",
+"out": [
+"",
+"baz-devel) baz-devel  bar"
+]
+},
+{
+"in": " baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "baz-develperl5_032(>= 1.0)python-gi  ",
+"out": [
+"baz-develperl5_032 (>= 1.0)",
+"python27-gi"
+]
+},
+{
+"in": "foo(>= 1.0)libx (= 1.2)",
+"out": [
+"foo (>= 1.0)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "  ,",
+"out": [
+""
+]
+},
+{
+"in": " (>= 1.0)(<2)\tpython2-six(<2)",
+"out": [
+"python2-six (<2)"
+]
+},
+{
+"in": "  (baz-devel  bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(  python-giperl5_032  ",
+"out": [
+"python-giperl5_032"
+]
+},
+{
+"in": "libx (= 1.2)\t, (>= 1.0)(), ",
+"out": [
+"",
+"(>= 1.0)()",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0) baz-develpython2-six((,, ",
+"out": [
+"",
+"(>= 1.0) baz-develpython2-six(("
+]
+},
+{
+"in": "(>= 1.0)(>= 1.0)(<2)),libx (= 1.2))foo",
+"out": [
+"(>= 1.0)(>= 1.0)(<2))",
+"libx (= 1.2))foo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " )bar (>= 1.0)libx (= 1.2)python-gi",
+"out": [
+")bar (>= 1.0)",
+"libx (= 1.2)",
+"python27-gi"
+]
+},
+{
+"in": "baz-devellibx (= 1.2)(<2)perl5_032python-giperl5_032,",
+"out": [
+"",
+"baz-devellibx (= 1.2)(<2)perl5_032python-giperl5_032"
+]
+},
+{
+"in": "bar)baz-devellibx (= 1.2)foo )\t",
+"out": [
+")",
+"bar)baz-devellibx (= 1.2)",
+"foo"
+]
+},
+{
+"in": ",",
+"out": [
+""
+]
+},
+{
+"in": ",baz-devel,(<2)baz-devel(",
+"out": [
+"",
+"(<2)baz-devel(",
+"baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "baz-develbar(>= 1.0)\t(>= 1.0)((<2), ",
+"out": [
+"",
+"baz-develbar(>= 1.0)\t(>= 1.0)((<2)"
+]
+},
+{
+"in": "  baz-devel  (>= 1.0)(<2)foo(",
+"out": [
+"baz-devel (>= 1.0)",
+"foo("
+]
+},
+{
+"in": "foo)barfooperl5_032  (",
+"out": [
+"foo)barfooperl5_032 ("
+]
+},
+{
+"in": "((>= 1.0)libx (= 1.2)\tfoo",
+"out": [
+"foo",
+"libx (= 1.2)"
+]
+},
+{
+"in": "foopython2-six  python2-sixbar  (>= 1.0)",
+"out": [
+"foopython2-six",
+"python2-sixbar (>= 1.0)"
+]
+},
+{
+"in": "libx (= 1.2)python-gi(<2),perl5_032python2-six)",
+"out": [
+"libx (= 1.2)python-gi(<2)",
+"perl5_032python2-six)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "      (foo  foo",
+"out": [
+"foo"
+]
+},
+{
+"in": ",",
+"out": [
+""
+]
+},
+{
+"in": ",\t(<2)python-gi",
+"out": [
+"",
+"(<2)python-gi"
+]
+},
+{
+"in": "baz-develfoobaz-devel(perl5_032",
+"out": [
+"baz-develfoobaz-devel(perl5_032"
+]
+},
+{
+"in": "(perl5_032    \t(",
+"out": []
+},
+{
+"in": "python-gi(>= 1.0)(barpython2-six",
+"out": [
+"python-gi (>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)perl5_032bar)",
+"out": [
+"perl5_032bar)"
+]
+},
+{
+"in": ",baz-develfoo\tpython-gilibx (= 1.2)python-gipython2-six",
+"out": [
+"",
+"baz-develfoo\tpython-gilibx (= 1.2)python-gipython2-six"
+]
+},
+{
+"in": "), ",
+"out": [
+"",
+")"
+]
+},
+{
+"in": ")(\t )(<2)(>= 1.0)",
+"out": [
+") (\t )"
+]
+},
+{
+"in": "(>= 1.0), foo, baz-devel, ,",
+"out": [
+"",
+"(>= 1.0)",
+"baz-devel",
+"foo"
+]
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(python2-sixbarlibx (= 1.2)python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "foopython2-sixbarperl5_032perl5_032  python2-six",
+"out": [
+"foopython2-sixbarperl5_032perl5_032",
+"python27-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032(\t(<2),",
+"out": [
+"",
+"perl5_032(\t(<2)"
+]
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": "libx (= 1.2)  libx (= 1.2)(",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "bar(<2)(>= 1.0)baz-devel,bar",
+"out": [
+"bar",
+"bar(<2)(>= 1.0)baz-devel"
+]
+},
+{
+"in": "barpython2-sixbar  ",
+"out": [
+"barpython2-sixbar"
+]
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  (  ",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ", (>= 1.0), (\t  ",
+"out": [
+"",
+"(",
+"(>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0), python-gi,(perl5_032)baz-devel",
+"out": [
+"(>= 1.0)",
+"(perl5_032)baz-devel",
+"python-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " )",
+"out": [
+")"
+]
+},
+{
+"in": "\t(>= 1.0))",
+"out": [
+")"
+]
+},
+{
+"in": "(<2)  foo)(<2)libx (= 1.2)",
+"out": [
+"foo) (<2)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(,(foobar",
+"out": [
+"(",
+"(foobar"
+]
+},
+{
+"in": "perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "baz-develpython-gi(",
+"out": [
+"baz-develpython-gi("
+]
+},
+{
+"in": "bar(>= 1.0)(>= 1.0)",
+"out": [
+"bar (>= 1.0)"
+]
+},
+{
+"in": "baz-devel((<2)barpython2-sixbar\t",
+"out": [
+"barpython2-sixbar",
+"baz-devel ((<2)"
+]
+},
+{
+"in": "python2-six(>= 1.0),python2-six)",
+"out": [
+"python2-six(>= 1.0)",
+"python2-six)"
+]
+},
+{
+"in": "perl5_032python-gilibx (= 1.2)(<2)foo(<2)",
+"out": [
+"foo (<2)",
+"perl5_032python-gilibx (= 1.2)"
+]
+},
+{
+"in": "\t\t  (>= 1.0),baz-devel",
+"out": [
+"(>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": ")libx (= 1.2)",
+"out": [
+")libx (= 1.2)"
+]
+},
+{
+"in": "python2-six ",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "bar, (",
+"out": [
+"(",
+"bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(perl5_032perl5_032",
+"out": []
+},
+{
+"in": "(, python-gilibx (= 1.2)barbar",
+"out": [
+"(",
+"python-gilibx (= 1.2)barbar"
+]
+},
+{
+"in": "(<2)(<2), , python-gifoo",
+"out": [
+"",
+"(<2)(<2)",
+"python-gifoo"
+]
+},
+{
+"in": "python2-sixperl5_032\t,perl5_032",
+"out": [
+"perl5_032",
+"python2-sixperl5_032"
+]
+},
+{
+"in": "libx (= 1.2),barfoo ",
+"out": [
+"barfoo",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python-gi  python2-sixpython-gipython2-sixlibx (= 1.2)libx (= 1.2)(",
+"out": [
+"libx (= 1.2)",
+"python2-sixpython-gipython2-sixlibx (= 1.2)",
+"python27-gi"
+]
+},
+{
+"in": "baz-develpython2-sixfoopython-gi,",
+"out": [
+"",
+"baz-develpython2-sixfoopython-gi"
+]
+},
+{
+"in": "python2-sixbarbar,",
+"out": [
+"",
+"python2-sixbarbar"
+]
+},
+{
+"in": ")python-gi  perl5_032python2-six  , ",
+"out": [
+"",
+")python-gi  perl5_032python2-six"
+]
+},
+{
+"in": ")foo(>= 1.0)baz-devel",
+"out": [
+")foo (>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": "  (<2)  perl5_032\t,  ",
+"out": [
+"",
+"(<2)  perl5_032"
+]
+},
+{
+"in": "foobarbaz-devel",
+"out": [
+"foobarbaz-devel"
+]
+},
+{
+"in": "python-gi )baz-develpython-gi",
+"out": [
+")baz-develpython-gi",
+"python27-gi"
+]
+},
+{
+"in": "python2-six(<2))(<2),  python2-six",
+"out": [
+"python2-six",
+"python2-six(<2))(<2)"
+]
+},
+{
+"in": "(<2)baz-devel, bar\t",
+"out": [
+"(<2)baz-devel",
+"bar"
+]
+},
+{
+"in": "libx (= 1.2)python-gilibx (= 1.2)perl5_032(<2)",
+"out": [
+"libx (= 1.2)",
+"perl5_032 (<2)",
+"python-gilibx (= 1.2)"
+]
+},
+{
+"in": "python-gifoo((<2)  python2-six\t",
+"out": [
+"python-gifoo ((<2)",
+"python27-six"
+]
+},
+{
+"in": "(<2)perl5_032bar",
+"out": [
+"perl5_032bar"
+]
+},
+{
+"in": "python2-six(",
+"out": [
+"python2-six("
+]
+},
+{
+"in": ")\tpython2-sixpython2-six(baz-devel",
+"out": [
+")",
+"python2-sixpython2-six(baz-devel"
+]
+},
+{
+"in": "perl5_032(python-gibaz-devel",
+"out": [
+"perl5_032(python-gibaz-devel"
+]
+},
+{
+"in": "python2-six,)foo((  ,",
+"out": [
+"",
+")foo((",
+"python2-six"
+]
+},
+{
+"in": ", baz-devel(libx (= 1.2)foo",
+"out": [
+"",
+"baz-devel(libx (= 1.2)foo"
+]
+},
+{
+"in": "()((>= 1.0)",
+"out": []
+},
+{
+"in": "libx (= 1.2)libx (= 1.2)baz-devel(>= 1.0)\tperl5_032libx (= 1.2),",
+"out": [
+"",
+"libx (= 1.2)libx (= 1.2)baz-devel(>= 1.0)\tperl5_032libx (= 1.2)"
+]
+},
+{
+"in": "(<2)libx (= 1.2)(<2)perl5_032\tpython2-six(",
+"out": [
+"libx (= 1.2)",
+"perl5_032",
+"python2-six("
+]
+},
+{
+"in": "bar\t(<2)\t(>= 1.0)python2-six,foo",
+"out": [
+"bar\t(<2)\t(>= 1.0)python2-six",
+"foo"
+]
+},
+{
+"in": "  \tbar(<2)(<2)baz-develpython-gi",
+"out": [
+"bar (<2)",
+"baz-develpython-gi"
+]
+},
+{
+"in": "  )(",
+"out": [
+")("
+]
+},
+{
+"in": "\tfoopython2-six\tfoo \t",
+"out": [
+"foo",
+"foopython2-six"
+]
+},
+{
+"in": "baz-devel(>= 1.0))",
+"out": [
+")",
+"baz-devel (>= 1.0)"
+]
+},
+{
+"in": "  foo  \t, ",
+"out": [
+"",
+"foo"
+]
+},
+{
+"in": "barpython2-six, \t",
+"out": [
+"",
+"barpython2-six"
+]
+},
+{
+"in": "libx (= 1.2)(",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": "perl5_032,\t(<2)",
+"out": [
+"(<2)",
+"perl5_032"
+]
+},
+{
+"in": "(baz-devel",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "baz-devel bar(<2)(>= 1.0)  , ,",
+"out": [
+"",
+"baz-devel bar(<2)(>= 1.0)"
+]
+},
+{
+"in": "(baz-devel(",
+"out": []
+},
+{
+"in": ")perl5_032 ",
+"out": [
+")perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "barpython2-six  bar",
+"out": [
+"bar",
+"barpython2-six"
+]
+},
+{
+"in": "baz-devel)python-gi, , python-gi(",
+"out": [
+"",
+"baz-devel)python-gi",
+"python-gi("
+]
+},
+{
+"in": "\t,(<2)libx (= 1.2)",
+"out": [
+"",
+"(<2)libx (= 1.2)"
+]
+},
+{
+"in": "\t)((>= 1.0)bar)",
+"out": [
+") ((>= 1.0)",
+"bar)"
+]
+},
+{
+"in": " (foo, baz-devel libx (= 1.2)(",
+"out": [
+"(foo",
+"baz-devel libx (= 1.2)("
+]
+},
+{
+"in": "(<2))\t ",
+"out": [
+")"
+]
+},
+{
+"in": "baz-develpython-giperl5_032baz-devel\tperl5_032(<2)\t",
+"out": [
+"baz-develpython-giperl5_032baz-devel",
+"perl5_032 (<2)"
+]
+},
+{
+"in": "(baz-develfoo(<2)\t)",
+"out": [
+")"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032)baz-develbar(<2)foo \t",
+"out": [
+"foo",
+"perl5_032)baz-develbar (<2)"
+]
+},
+{
+"in": "perl5_032(",
+"out": [
+"perl5_032("
+]
+},
+{
+"in": "python-giperl5_032baz-devel  python-gi,(>= 1.0)  ",
+"out": [
+"(>= 1.0)",
+"python-giperl5_032baz-devel  python-gi"
+]
+},
+{
+"in": "(),  python2-six",
+"out": [
+"()",
+"python2-six"
+]
+},
+{
+"in": "python2-six)  ),",
+"out": [
+"",
+"python2-six)  )"
+]
+},
+{
+"in": "libx (= 1.2),(",
+"out": [
+"(",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "foo(libx (= 1.2)foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "foobaz-devel  ",
+"out": [
+"foobaz-devel"
+]
+},
+{
+"in": "\tlibx (= 1.2)(>= 1.0), libx (= 1.2)",
+"out": [
+"libx (= 1.2)",
+"libx (= 1.2)(>= 1.0)"
+]
+},
+{
+"in": "fooperl5_032)(>= 1.0)python-gi",
+"out": [
+"fooperl5_032) (>= 1.0)",
+"python27-gi"
+]
+},
+{
+"in": "\t)(<2)(>= 1.0)",
+"out": [
+") (<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ",bar",
+"out": [
+"",
+"bar"
+]
+},
+{
+"in": ")foo, baz-devel  python2-six",
+"out": [
+")foo",
+"baz-devel  python2-six"
+]
+},
+{
+"in": ", python2-six(<2)",
+"out": [
+"",
+"python2-six(<2)"
+]
+},
+{
+"in": "libx (= 1.2)(>= 1.0)python-gibarperl5_032",
+"out": [
+"libx (= 1.2)",
+"python-gibarperl5_032"
+]
+},
+{
+"in": "baz-develfoo\t",
+"out": [
+"baz-develfoo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "perl5_032perl5_032foo(",
+"out": [
+"perl5_032perl5_032foo("
+]
+},
+{
+"in": " bar,,bar(<2)python-gi ",
+"out": [
+"",
+"bar",
+"bar(<2)python-gi"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "libx (= 1.2)perl5_032foo(",
+"out": [
+"libx (= 1.2)",
+"perl5_032foo("
+]
+},
+{
+"in": "  \t,(>= 1.0),   ",
+"out": [
+"",
+"(>= 1.0)"
+]
+},
+{
+"in": "))baz-devellibx (= 1.2)bar(python2-six",
+"out": [
+"))baz-devellibx (= 1.2)",
+"bar(python2-six"
+]
+},
+{
+"in": "libx (= 1.2)fooperl5_032baz-devel((>= 1.0) (",
+"out": [
+"fooperl5_032baz-devel ((>= 1.0)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python-gibaz-devel(",
+"out": [
+"python-gibaz-devel("
+]
+},
+{
+"in": "foo(>= 1.0)foobaz-devel(",
+"out": [
+"foo (>= 1.0)",
+"foobaz-devel("
+]
+},
+{
+"in": "baz-develfoobarpython2-sixpython2-six",
+"out": [
+"baz-develfoobarpython2-sixpython2-six"
+]
+},
+{
+"in": "\t), foo(foo",
+"out": [
+")",
+"foo(foo"
+]
+},
+{
+"in": "\t,baz-develbaz-devel  ",
+"out": [
+"",
+"baz-develbaz-devel"
+]
+},
+{
+"in": "(fooperl5_032",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "   python2-six  ",
+"out": [
+"python27-six"
+]
+},
+{
+"in": ")baz-devel(<2),, \t ",
+"out": [
+"",
+")baz-devel(<2)"
+]
+},
+{
+"in": "libx (= 1.2), libx (= 1.2))",
+"out": [
+"libx (= 1.2)",
+"libx (= 1.2))"
+]
+},
+{
+"in": ", python-gi ",
+"out": [
+"",
+"python-gi"
+]
+},
+{
+"in": "python-gipython-gi perl5_032,foobaz-devel(<2)",
+"out": [
+"foobaz-devel(<2)",
+"python-gipython-gi perl5_032"
+]
+},
+{
+"in": "python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "(>= 1.0)perl5_032(<2)bar(>= 1.0), python2-six  ",
+"out": [
+"(>= 1.0)perl5_032(<2)bar(>= 1.0)",
+"python2-six"
+]
+},
+{
+"in": ", python-gipython-gi\t, foofoopython2-six",
+"out": [
+"",
+"foofoopython2-six",
+"python-gipython-gi"
+]
+},
+{
+"in": "(",
+"out": []
+},
+{
+"in": ",(<2), ",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": "perl5_032baz-develpython2-sixpython2-six",
+"out": [
+"perl5_032baz-develpython2-sixpython2-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ", bar, python2-six(<2)",
+"out": [
+"",
+"bar",
+"python2-six(<2)"
+]
+},
+{
+"in": "bar(, foopython2-six",
+"out": [
+"bar(",
+"foopython2-six"
+]
+},
+{
+"in": "baz-devel)bar",
+"out": [
+"baz-devel)bar"
+]
+},
+{
+"in": "(<2)perl5_032python2-six  \t)(",
+"out": [
+")(",
+"perl5_032python2-six"
+]
+},
+{
+"in": "baz-develbar\tpython-gi(",
+"out": [
+"baz-develbar",
+"python-gi("
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "  baz-devel)",
+"out": [
+"baz-devel)"
+]
+},
+{
+"in": "bar  foo  python-gi\t",
+"out": [
+"bar",
+"foo",
+"python27-gi"
+]
+},
+{
+"in": "foopython2-six,python2-six",
+"out": [
+"foopython2-six",
+"python2-six"
+]
+},
+{
+"in": "\tbarlibx (= 1.2)(python2-sixbaz-devel(<2)",
+"out": [
+"barlibx (= 1.2)"
+]
+},
+{
+"in": "\t(>= 1.0)",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "baz-devel( ,(>= 1.0)perl5_032",
+"out": [
+"(>= 1.0)perl5_032",
+"baz-devel("
+]
+},
+{
+"in": "python2-six,",
+"out": [
+"",
+"python2-six"
+]
+},
+{
+"in": "bar(<2))",
+"out": [
+")",
+"bar (<2)"
+]
+},
+{
+"in": "barbaz-devel(foo",
+"out": [
+"barbaz-devel(foo"
+]
+},
+{
+"in": " (<2)python2-six, fooperl5_032 (>= 1.0)",
+"out": [
+"(<2)python2-six",
+"fooperl5_032 (>= 1.0)"
+]
+},
+{
+"in": "\tpython2-six)bar,\tlibx (= 1.2)bar",
+"out": [
+"libx (= 1.2)bar",
+"python2-six)bar"
+]
+},
+{
+"in": ", bar(<2)baz-devel",
+"out": [
+"",
+"bar(<2)baz-devel"
+]
+},
+{
+"in": ")  (>= 1.0)",
+"out": [
+") (>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "baz-devel(baz-develpython-gi",
+"out": [
+"baz-devel(baz-develpython-gi"
+]
+},
+{
+"in": "(<2)\t\t ",
+"out": []
+},
+{
+"in": "python-gibar(, ,\tbaz-devel",
+"out": [
+"",
+"baz-devel",
+"python-gibar("
+]
+},
+{
+"in": "baz-devellibx (= 1.2)( ,)(",
+"out": [
+")(",
+"baz-devellibx (= 1.2)("
+]
+},
+{
+"in": "perl5_032(<2)python2-sixfoofoo, ,,",
+"out": [
+"",
+"perl5_032(<2)python2-sixfoofoo"
+]
+},
+{
+"in": "(>= 1.0)libx (= 1.2))   (baz-devel",
+"out": [
+") (baz-devel",
+"libx (= 1.2)"
+]
+},
+{
+"in": "fooperl5_032",
+"out": [
+"fooperl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\tlibx (= 1.2)(>= 1.0)) python2-six",
+"out": [
+")",
+"libx (= 1.2)",
+"python27-six"
+]
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": "python2-six barbaz-develpython-gipython2-six",
+"out": [
+"barbaz-develpython-gipython2-six",
+"python27-six"
+]
+},
+{
+"in": "foo  python-gi\t",
+"out": [
+"foo",
+"python27-gi"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "))    ",
+"out": [
+"))"
+]
+},
+{
+"in": " ,   \tpython-gilibx (= 1.2)",
+"out": [
+"",
+"python-gilibx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2)(foopython2-six, python2-sixperl5_032perl5_032",
+"out": [
+"libx (= 1.2)(foopython2-six",
+"python2-sixperl5_032perl5_032"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ") foo,bar, perl5_032",
+"out": [
+") foo",
+"bar",
+"perl5_032"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "libx (= 1.2)( )\t",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)python-gi(>= 1.0)(foo",
+"out": [
+"python-gi (>= 1.0)"
+]
+},
+{
+"in": "python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": ",, \tlibx (= 1.2), libx (= 1.2)barbar",
+"out": [
+"",
+"libx (= 1.2)",
+"libx (= 1.2)barbar"
+]
+},
+{
+"in": "(perl5_032  , perl5_032\t, ",
+"out": [
+"",
+"(perl5_032",
+"perl5_032"
+]
+},
+{
+"in": "perl5_032python-gi)perl5_032(   ",
+"out": [
+"perl5_032python-gi)perl5_032("
+]
+},
+{
+"in": "python-giperl5_032",
+"out": [
+"python-giperl5_032"
+]
+},
+{
+"in": " (>= 1.0) ,foolibx (= 1.2)baz-devel(<2)",
+"out": [
+"(>= 1.0)",
+"foolibx (= 1.2)baz-devel(<2)"
+]
+},
+{
+"in": "foobar,  bar",
+"out": [
+"bar",
+"foobar"
+]
+},
+{
+"in": "foo(>= 1.0))",
+"out": [
+")",
+"foo (>= 1.0)"
+]
+},
+{
+"in": "python-gibar)foolibx (= 1.2)python2-six)foo",
+"out": [
+"python-gibar)foolibx (= 1.2)",
+"python2-six)foo"
+]
+},
+{
+"in": "python2-sixpython2-six(>= 1.0)",
+"out": [
+"python2-sixpython2-six (>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0)baz-devel(>= 1.0)\t, ",
+"out": [
+"",
+"(>= 1.0)baz-devel(>= 1.0)"
+]
+},
+{
+"in": "bar(foopython2-six(>= 1.0), )  ",
+"out": [
+")",
+"bar(foopython2-six(>= 1.0)"
+]
+},
+{
+"in": "(libx (= 1.2)(>= 1.0)bar(<2)  ",
+"out": [
+"bar (<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " perl5_032 ",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": " libx (= 1.2)(<2)(>= 1.0), (>= 1.0)(<2)",
+"out": [
+"(>= 1.0)(<2)",
+"libx (= 1.2)(<2)(>= 1.0)"
+]
+},
+{
+"in": "\t  ",
+"out": []
+},
+{
+"in": "foo(python-gi\t",
+"out": [
+"foo(python-gi"
+]
+},
+{
+"in": "(<2)python2-six    libx (= 1.2)    libx (= 1.2)",
+"out": [
+"libx (= 1.2)",
+"python27-six"
+]
+},
+{
+"in": ",(>= 1.0)\tfoopython2-sixlibx (= 1.2)(<2)  ",
+"out": [
+"",
+"(>= 1.0)\tfoopython2-sixlibx (= 1.2)(<2)"
+]
+},
+{
+"in": ",python-gi(>= 1.0)libx (= 1.2) ,bar",
+"out": [
+"",
+"bar",
+"python-gi(>= 1.0)libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0)libx (= 1.2)  python2-sixfoo",
+"out": [
+"libx (= 1.2)",
+"python2-sixfoo"
+]
+},
+{
+"in": "barperl5_032foobarperl5_032    ",
+"out": [
+"barperl5_032foobarperl5_032"
+]
+},
+{
+"in": "((bar, (<2)  foo",
+"out": [
+"((bar",
+"(<2)  foo"
+]
+},
+{
+"in": "baz-devel(<2)((<2)\tbar",
+"out": [
+"bar",
+"baz-devel (<2)"
+]
+},
+{
+"in": "libx (= 1.2)(<2) (<2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(, \t(>= 1.0)foobar",
+"out": [
+"(",
+"(>= 1.0)foobar"
+]
+},
+{
+"in": "(>= 1.0)\t  , baz-devel(<2)\t",
+"out": [
+"(>= 1.0)",
+"baz-devel(<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "python-gifoo\t\tpython2-sixpython-gi\t",
+"out": [
+"python-gifoo",
+"python2-sixpython-gi"
+]
+},
+{
+"in": "baz-devel((>= 1.0)perl5_032perl5_032foo, (<2)",
+"out": [
+"(<2)",
+"baz-devel((>= 1.0)perl5_032perl5_032foo"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": ")libx (= 1.2)baz-devel  ",
+"out": [
+")libx (= 1.2)",
+"baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " perl5_032python-gipython-giperl5_032  foo)",
+"out": [
+"foo)",
+"perl5_032python-gipython-giperl5_032"
+]
+},
+{
+"in": "libx (= 1.2)(<2)baz-devel",
+"out": [
+"baz-devel",
+"libx (= 1.2)"
+]
+},
+{
+"in": "    (<2),  (<2)",
+"out": [
+"(<2)"
+]
+},
+{
+"in": ")\t(libx (= 1.2)python-gibar  ",
+"out": [
+") (libx (= 1.2)",
+"python-gibar"
+]
+},
+{
+"in": "python2-sixlibx (= 1.2)perl5_032,perl5_032   libx (= 1.2)",
+"out": [
+"perl5_032   libx (= 1.2)",
+"python2-sixlibx (= 1.2)perl5_032"
+]
+},
+{
+"in": ",,(libx (= 1.2))libx (= 1.2)bar",
+"out": [
+"",
+"(libx (= 1.2))libx (= 1.2)bar"
+]
+},
+{
+"in": ",(<2)",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": "(>= 1.0)baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": ")(foo))",
+"out": [
+")"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gi  ",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "(,python2-six (<2))",
+"out": [
+"(",
+"python2-six (<2))"
+]
+},
+{
+"in": "libx (= 1.2)\t",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "\t,   , perl5_032python-gi\tpython-gi",
+"out": [
+"",
+"perl5_032python-gi\tpython-gi"
+]
+},
+{
+"in": "baz-devel python-gi,(<2)\t",
+"out": [
+"(<2)",
+"baz-devel python-gi"
+]
+},
+{
+"in": ",fooperl5_032  ",
+"out": [
+"",
+"fooperl5_032"
+]
+},
+{
+"in": " baz-devel,   (>= 1.0),",
+"out": [
+"",
+"(>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": "(, ",
+"out": [
+"",
+"("
+]
+},
+{
+"in": "\t  ",
+"out": []
+},
+{
+"in": "\tlibx (= 1.2)  ()\t(<2))",
+"out": [
+")",
+"libx (= 1.2)"
+]
+},
+{
+"in": "barbarperl5_032python-gi",
+"out": [
+"barbarperl5_032python-gi"
+]
+},
+{
+"in": "(libx (= 1.2) baz-devel, ,baz-devel",
+"out": [
+"",
+"(libx (= 1.2) baz-devel",
+"baz-devel"
+]
+},
+{
+"in": "\t()  ,,((>= 1.0)",
+"out": [
+"",
+"((>= 1.0)",
+"()"
+]
+},
+{
+"in": ")(>= 1.0)",
+"out": [
+") (>= 1.0)"
+]
+},
+{
+"in": ")perl5_032perl5_032,python2-six  ",
+"out": [
+")perl5_032perl5_032",
+"python2-six"
+]
+},
+{
+"in": "(<2)perl5_032python-gi(python2-sixlibx (= 1.2)libx (= 1.2)(",
+"out": [
+"libx (= 1.2)",
+"perl5_032python-gi (python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": "bar\t,(",
+"out": [
+"(",
+"bar"
+]
+},
+{
+"in": " ((>= 1.0)perl5_032(<2)(",
+"out": [
+"perl5_032 (<2)"
+]
+},
+{
+"in": "(>= 1.0),baz-devel",
+"out": [
+"(>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": "(, ",
+"out": [
+"",
+"("
+]
+},
+{
+"in": "(python2-six(>= 1.0)\t )baz-devel",
+"out": [
+")baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)(<2),\tbaz-develpython2-six",
+"out": [
+"(<2)(<2)",
+"baz-develpython2-six"
+]
+},
+{
+"in": " ",
+"out": []
+},
+{
+"in": ", python-gi",
+"out": [
+"",
+"python-gi"
+]
+},
+{
+"in": " perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "  (foofoobaz-devel  python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\tfoobarlibx (= 1.2),bar, ",
+"out": [
+"",
+"bar",
+"foobarlibx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gi(<2)baz-devel",
+"out": [
+"baz-devel",
+"python-gi (<2)"
+]
+},
+{
+"in": "perl5_032,\t(<2)foo\tbar",
+"out": [
+"(<2)foo\tbar",
+"perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2)\tlibx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "  , baz-develpython-gibar",
+"out": [
+"",
+"baz-develpython-gibar"
+]
+},
+{
+"in": "libx (= 1.2)python-gi)libx (= 1.2)\t  ",
+"out": [
+"libx (= 1.2)",
+"python-gi)libx (= 1.2)"
+]
+},
+{
+"in": "foofoopython-gi( ",
+"out": [
+"foofoopython-gi("
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "foopython2-six",
+"out": [
+"foopython2-six"
+]
+},
+{
+"in": "python2-six  baz-develbarfoobar",
+"out": [
+"baz-develbarfoobar",
+"python27-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " (<2),perl5_032perl5_032\t",
+"out": [
+"(<2)",
+"perl5_032perl5_032"
+]
+},
+{
+"in": "  \t,",
+"out": [
+""
+]
+},
+{
+"in": "\t(<2)bar",
+"out": [
+"bar"
+]
+},
+{
+"in": ",(>= 1.0), ",
+"out": [
+"",
+"(>= 1.0)"
+]
+},
+{
+"in": "  foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  foopython2-six",
+"out": [
+"foopython2-six"
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": ", barbaz-devel(<2)foopython2-sixpython-gi",
+"out": [
+"",
+"barbaz-devel(<2)foopython2-sixpython-gi"
+]
+},
+{
+"in": "(>= 1.0)),\tpython-gi ",
+"out": [
+"(>= 1.0))",
+"python-gi"
+]
+},
+{
+"in": ", ,barperl5_032",
+"out": [
+"",
+"barperl5_032"
+]
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "  \t",
+"out": []
+},
+{
+"in": "perl5_032(,fooperl5_032 (",
+"out": [
+"fooperl5_032 (",
+"perl5_032("
+]
+},
+{
+"in": "(python-gi\t\t",
+"out": []
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": "perl5_032\tbar\t bar, python-gi",
+"out": [
+"perl5_032\tbar\t bar",
+"python-gi"
+]
+},
+{
+"in": "barfoo(<2))",
+"out": [
+")",
+"barfoo (<2)"
+]
+},
+{
+"in": "perl5_032,\t,python2-six ",
+"out": [
+"",
+"perl5_032",
+"python2-six"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": ", python2-sixpython2-six(((>= 1.0)",
+"out": [
+"",
+"python2-sixpython2-six(((>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  bar\t\t(<2)\t",
+"out": [
+"bar (<2)"
+]
+},
+{
+"in": "  perl5_032python-gipython-gi",
+"out": [
+"perl5_032python-gipython-gi"
+]
+},
+{
+"in": "barpython-gi python2-six(<2)python2-six",
+"out": [
+"barpython-gi",
+"python27-six"
+]
+},
+{
+"in": "libx (= 1.2))((python2-sixlibx (= 1.2),",
+"out": [
+"",
+"libx (= 1.2))((python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": ",,(bar,, bar",
+"out": [
+"",
+"(bar",
+"bar"
+]
+},
+{
+"in": "), ), libx (= 1.2)",
+"out": [
+")",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python-gi,(>= 1.0)libx (= 1.2)libx (= 1.2)  \t",
+"out": [
+"(>= 1.0)libx (= 1.2)libx (= 1.2)",
+"python-gi"
+]
+},
+{
+"in": "  \t",
+"out": []
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "(python2-six,,",
+"out": [
+"",
+"(python2-six"
+]
+},
+{
+"in": "(",
+"out": []
+},
+{
+"in": "perl5_032,   (barbarpython-gi",
+"out": [
+"(barbarpython-gi",
+"perl5_032"
+]
+},
+{
+"in": "(<2)baz-develbar ,bar(<2)foo",
+"out": [
+"(<2)baz-develbar",
+"bar(<2)foo"
+]
+},
+{
+"in": "bar, (>= 1.0)libx (= 1.2)(<2),libx (= 1.2)",
+"out": [
+"(>= 1.0)libx (= 1.2)(<2)",
+"bar",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0)python2-six)perl5_032)(python2-six",
+"out": [
+"python2-six)perl5_032)(python2-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)libx (= 1.2),   , ",
+"out": [
+"",
+"(>= 1.0)libx (= 1.2)"
+]
+},
+{
+"in": "python-gi(<2)(<2)bar",
+"out": [
+"bar",
+"python-gi (<2)"
+]
+},
+{
+"in": "(>= 1.0)(>= 1.0)",
+"out": []
+},
+{
+"in": " ",
+"out": []
+},
+{
+"in": "(>= 1.0)perl5_032python-gibar , ",
+"out": [
+"",
+"(>= 1.0)perl5_032python-gibar"
+]
+},
+{
+"in": "baz-develpython2-six)(<2)(<2) ",
+"out": [
+"baz-develpython2-six) (<2)"
+]
+},
+{
+"in": " baz-develfoo perl5_032   ",
+"out": [
+"baz-develfoo",
+"perl5_032"
+]
+},
+{
+"in": " ",
+"out": []
+},
+{
+"in": ", python2-six, baz-devellibx (= 1.2)",
+"out": [
+"",
+"baz-devellibx (= 1.2)",
+"python2-six"
+]
+},
+{
+"in": "  perl5_032)libx (= 1.2)(>= 1.0)barlibx (= 1.2)python2-six",
+"out": [
+"barlibx (= 1.2)",
+"perl5_032)libx (= 1.2)",
+"python27-six"
+]
+},
+{
+"in": "baz-devel  libx (= 1.2)perl5_032",
+"out": [
+"baz-devel",
+"libx (= 1.2)",
+"perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "bar(",
+"out": [
+"bar("
+]
+},
+{
+"in": " (>= 1.0), ",
+"out": [
+"",
+"(>= 1.0)"
+]
+},
+{
+"in": "python-gibaz-devellibx (= 1.2)(<2)((<2)\t",
+"out": [
+"python-gibaz-devellibx (= 1.2)"
+]
+},
+{
+"in": ",",
+"out": [
+""
+]
+},
+{
+"in": "perl5_032\t",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": ", ) (<2)foo\t(<2)",
+"out": [
+"",
+") (<2)foo\t(<2)"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "(  python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "barperl5_032",
+"out": [
+"barperl5_032"
+]
+},
+{
+"in": "perl5_032python-gi  barperl5_032,",
+"out": [
+"",
+"perl5_032python-gi  barperl5_032"
+]
+},
+{
+"in": "baz-devel )\t,bar, ",
+"out": [
+"",
+"bar",
+"baz-devel )"
+]
+},
+{
+"in": "baz-develfoopython2-six ",
+"out": [
+"baz-develfoopython2-six"
+]
+},
+{
+"in": "python-gi)",
+"out": [
+"python-gi)"
+]
+},
+{
+"in": "foo(  barbar",
+"out": [
+"barbar",
+"foo("
+]
+},
+{
+"in": " perl5_032(>= 1.0)libx (= 1.2), python-gi",
+"out": [
+"perl5_032(>= 1.0)libx (= 1.2)",
+"python-gi"
+]
+},
+{
+"in": "   ( ",
+"out": []
+},
+{
+"in": "foo ,python-gi",
+"out": [
+"foo",
+"python-gi"
+]
+},
+{
+"in": "\tpython2-six  python2-sixbaz-devel",
+"out": [
+"python2-sixbaz-devel",
+"python27-six"
+]
+},
+{
+"in": "libx (= 1.2)foo  foo), ",
+"out": [
+"",
+"libx (= 1.2)foo  foo)"
+]
+},
+{
+"in": ",(  , ,)\t",
+"out": [
+"",
+"(",
+")"
+]
+},
+{
+"in": " perl5_032python-gi, \t(",
+"out": [
+"(",
+"perl5_032python-gi"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "perl5_032  python2-six",
+"out": [
+"perl5_032",
+"python27-six"
+]
+},
+{
+"in": "(libx (= 1.2) baz-devel\t(",
+"out": [
+"baz-devel ("
+]
+},
+{
+"in": "python-gi(>= 1.0)fooperl5_032perl5_032,(,",
+"out": [
+"",
+"(",
+"python-gi(>= 1.0)fooperl5_032perl5_032"
+]
+},
+{
+"in": "python2-six)perl5_032,",
+"out": [
+"",
+"python2-six)perl5_032"
+]
+},
+{
+"in": "\tpython2-sixpython2-sixpython2-sixperl5_032perl5_032libx (= 1.2)",
+"out": [
+"python2-sixpython2-sixpython2-sixperl5_032perl5_032libx (= 1.2)"
+]
+},
+{
+"in": "bar(<2)baz-devel\tperl5_032python-gi",
+"out": [
+"bar (<2)",
+"baz-devel",
+"perl5_032python-gi"
+]
+},
+{
+"in": "libx (= 1.2)libx (= 1.2)foobaz-devel((<2)  (",
+"out": [
+"foobaz-devel ((<2)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\t  ",
+"out": []
+},
+{
+"in": "(>= 1.0)(>= 1.0)",
+"out": []
+},
+{
+"in": "libx (= 1.2)(<2), perl5_032((>= 1.0)  bar",
+"out": [
+"libx (= 1.2)(<2)",
+"perl5_032((>= 1.0)  bar"
+]
+},
+{
+"in": "((>= 1.0)\t",
+"out": []
+},
+{
+"in": "python-gi(<2)perl5_032",
+"out": [
+"perl5_032",
+"python-gi (<2)"
+]
+},
+{
+"in": "bar libx (= 1.2)baz-devellibx (= 1.2)",
+"out": [
+"bar",
+"baz-devellibx (= 1.2)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "baz-develpython2-six",
+"out": [
+"baz-develpython2-six"
+]
+},
+{
+"in": "(<2)foo(",
+"out": [
+"foo("
+]
+},
+{
+"in": "(<2)\t python-gi)",
+"out": [
+"python-gi)"
+]
+},
+{
+"in": "bar(<2)(<2)libx (= 1.2)baz-devel  ",
+"out": [
+"bar (<2)",
+"baz-devel",
+"libx (= 1.2)"
+]
+},
+{
+"in": "baz-devel)python2-six)perl5_032(>= 1.0)\tpython2-six",
+"out": [
+"baz-devel)python2-six)perl5_032 (>= 1.0)",
+"python27-six"
+]
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "), python2-sixbaz-develpython-gipython2-six,",
+"out": [
+"",
+")",
+"python2-sixbaz-develpython-gipython2-six"
+]
+},
+{
+"in": "(perl5_032python-gi,python2-six(>= 1.0)",
+"out": [
+"(perl5_032python-gi",
+"python2-six(>= 1.0)"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "foobaz-develperl5_032  ",
+"out": [
+"foobaz-develperl5_032"
+]
+},
+{
+"in": "libx (= 1.2) ",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "python-gipython2-six(>= 1.0)baz-develpython-gilibx (= 1.2)(<2)perl5_032",
+"out": [
+"baz-develpython-gilibx (= 1.2)",
+"perl5_032",
+"python-gipython2-six (>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0)\t\t(>= 1.0)baz-develpython-gi    ",
+"out": [
+"baz-develpython-gi"
+]
+},
+{
+"in": ", , python2-six python2-sixpython2-six),",
+"out": [
+"",
+"python2-six python2-sixpython2-six)"
+]
+},
+{
+"in": ",    libx (= 1.2)python2-sixfoo  bar",
+"out": [
+"",
+"libx (= 1.2)python2-sixfoo  bar"
+]
+},
+{
+"in": "(>= 1.0)perl5_032(<2)python-gi  , ",
+"out": [
+"",
+"(>= 1.0)perl5_032(<2)python-gi"
+]
+},
+{
+"in": "(<2),(perl5_032(>= 1.0)python-gi",
+"out": [
+"(<2)",
+"(perl5_032(>= 1.0)python-gi"
+]
+},
+{
+"in": ",  , (>= 1.0)(, bar",
+"out": [
+"",
+"(>= 1.0)(",
+"bar"
+]
+},
+{
+"in": "baz-develbaz-devel(>= 1.0)perl5_032\t(>= 1.0)(",
+"out": [
+"baz-develbaz-devel (>= 1.0)",
+"perl5_032 (>= 1.0)"
+]
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six  (<2)((fooperl5_032)",
+"out": [
+"python2-six (<2)"
+]
+},
+{
+"in": "python-gipython-gibar",
+"out": [
+"python-gipython-gibar"
+]
+},
+{
+"in": "python-gi,,foo(>= 1.0) ",
+"out": [
+"",
+"foo(>= 1.0)",
+"python-gi"
+]
+},
+{
+"in": "bar   bar(>= 1.0)(\tpython-gi",
+"out": [
+"bar (>= 1.0)",
+"python27-gi"
+]
+},
+{
+"in": "python-gilibx (= 1.2)python-giperl5_032(>= 1.0), ",
+"out": [
+"",
+"python-gilibx (= 1.2)python-giperl5_032(>= 1.0)"
+]
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": "(>= 1.0),(>= 1.0)(<2)\tperl5_032python-gifoo",
+"out": [
+"(>= 1.0)",
+"(>= 1.0)(<2)\tperl5_032python-gifoo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)), foobaz-devel , foo",
+"out": [
+"(>= 1.0))",
+"foo",
+"foobaz-devel"
+]
+},
+{
+"in": "python2-sixbaz-devel\tpython2-six\t",
+"out": [
+"python2-sixbaz-devel",
+"python27-six"
+]
+},
+{
+"in": ",foo  perl5_032\t",
+"out": [
+"",
+"foo  perl5_032"
+]
+},
+{
+"in": "libx (= 1.2)perl5_032foo ",
+"out": [
+"libx (= 1.2)",
+"perl5_032foo"
+]
+},
+{
+"in": "python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": ", perl5_032foo,(\t",
+"out": [
+"",
+"(",
+"perl5_032foo"
+]
+},
+{
+"in": "python-gi, baz-devel, foopython2-six(",
+"out": [
+"baz-devel",
+"foopython2-six(",
+"python-gi"
+]
+},
+{
+"in": "baz-devel(<2)",
+"out": [
+"baz-devel (<2)"
+]
+},
+{
+"in": "barperl5_032foo",
+"out": [
+"barperl5_032foo"
+]
+},
+{
+"in": "bar), baz-devellibx (= 1.2)\t",
+"out": [
+"bar)",
+"baz-devellibx (= 1.2)"
+]
+},
+{
+"in": "(<2), , ",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": ",python-gi ",
+"out": [
+"",
+"python-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "foolibx (= 1.2)python2-sixbaz-devel, foo(>= 1.0)(<2)",
+"out": [
+"foo(>= 1.0)(<2)",
+"foolibx (= 1.2)python2-sixbaz-devel"
+]
+},
+{
+"in": "bar\t(<2)libx (= 1.2)(<2)",
+"out": [
+"bar (<2)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(<2)baz-devel libx (= 1.2)",
+"out": [
+"baz-devel",
+"libx (= 1.2)"
+]
+},
+{
+"in": " baz-devel  foo,",
+"out": [
+"",
+"baz-devel  foo"
+]
+},
+{
+"in": "(<2)(<2)\t\t",
+"out": []
+},
+{
+"in": ")libx (= 1.2)python-gi\tperl5_032 (,",
+"out": [
+"",
+")libx (= 1.2)python-gi\tperl5_032 ("
+]
+},
+{
+"in": "foobaz-devel(",
+"out": [
+"foobaz-devel("
+]
+},
+{
+"in": " ( ",
+"out": []
+},
+{
+"in": ",",
+"out": [
+""
+]
+},
+{
+"in": "(<2) (\t (>= 1.0)",
+"out": []
+},
+{
+"in": " perl5_032  perl5_032(",
+"out": [
+"perl5_032",
+"perl5_032("
+]
+},
+{
+"in": "  foobar , baz-develpython2-six",
+"out": [
+"baz-develpython2-six",
+"foobar"
+]
+},
+{
+"in": "(<2),   \t,",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": "\tfooperl5_032baz-devel,python-gipython2-sixpython-gi",
+"out": [
+"fooperl5_032baz-devel",
+"python-gipython2-sixpython-gi"
+]
+},
+{
+"in": "python-gi  python-gi, python2-six(>= 1.0)baz-devel",
+"out": [
+"python-gi  python-gi",
+"python2-six(>= 1.0)baz-devel"
+]
+},
+{
+"in": "   ",
+"out": []
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "python-gibar(<2)(<2)bar",
+"out": [
+"bar",
+"python-gibar (<2)"
+]
+},
+{
+"in": "),(foo",
+"out": [
+"(foo",
+")"
+]
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": " , , ",
+"out": [
+""
+]
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "()(perl5_032",
+"out": []
+},
+{
+"in": "bar  bar(,perl5_032)",
+"out": [
+"bar  bar(",
+"perl5_032)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gi ",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": ")barbar,",
+"out": [
+"",
+")barbar"
+]
+},
+{
+"in": "baz-devellibx (= 1.2))",
+"out": [
+")",
+"baz-devellibx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0)python2-sixperl5_032\t bar",
+"out": [
+"bar",
+"python2-sixperl5_032"
+]
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": "perl5_032 perl5_032)barbar",
+"out": [
+"perl5_032",
+"perl5_032)barbar"
+]
+},
+{
+"in": "python-giperl5_032bar, \t\t",
+"out": [
+"",
+"python-giperl5_032bar"
+]
+},
+{
+"in": "bar(>= 1.0)perl5_032(<2)bar",
+"out": [
+"bar",
+"perl5_032 (<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(>= 1.0)libx (= 1.2)perl5_032(baz-devel",
+"out": [
+"libx (= 1.2)",
+"perl5_032(baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " ),python2-six, perl5_032",
+"out": [
+")",
+"perl5_032",
+"python2-six"
+]
+},
+{
+"in": "(<2)barbar",
+"out": [
+"barbar"
+]
+},
+{
+"in": "bar  \t",
+"out": [
+"bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032python-gi(>= 1.0)python-gibaz-devel",
+"out": [
+"perl5_032python-gi (>= 1.0)",
+"python-gibaz-devel"
+]
+},
+{
+"in": ", (foo(<2)",
+"out": [
+"",
+"(foo(<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "foofoo(<2)perl5_032 (<2)",
+"out": [
+"foofoo (<2)",
+"perl5_032 (<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  )libx (= 1.2)(python2-six, python2-six",
+"out": [
+")libx (= 1.2)(python2-six",
+"python2-six"
+]
+},
+{
+"in": "\t(<2)python-gi)libx (= 1.2)",
+"out": [
+"python-gi)libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "baz-devel)(barbar)",
+"out": [
+"baz-devel) (barbar)"
+]
+},
+{
+"in": "python-gi,(<2)foo  libx (= 1.2)",
+"out": [
+"(<2)foo  libx (= 1.2)",
+"python-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ",python-giperl5_032python-gilibx (= 1.2)python2-six",
+"out": [
+"",
+"python-giperl5_032python-gilibx (= 1.2)python2-six"
+]
+},
+{
+"in": "foo((<2)  python2-six(>= 1.0))",
+"out": [
+")",
+"foo ((<2)",
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": " ",
+"out": []
+},
+{
+"in": ")\tbar,, ",
+"out": [
+"",
+")\tbar"
+]
+},
+{
+"in": "(<2)foo)python2-six",
+"out": [
+"foo)python2-six"
+]
+},
+{
+"in": ",((()barbar ",
+"out": [
+"",
+"((()barbar"
+]
+},
+{
+"in": " ",
+"out": []
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": " python-gi\tlibx (= 1.2)",
+"out": [
+"libx (= 1.2)",
+"python27-gi"
+]
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": " barbaz-devel(<2)\t(<2)",
+"out": [
+"barbaz-devel (<2)"
+]
+},
+{
+"in": " baz-devel, baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "(  libx (= 1.2)baz-devellibx (= 1.2)foo ",
+"out": [
+"baz-devellibx (= 1.2)",
+"foo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032python-gi(<2)barpython-gi",
+"out": [
+"barpython-gi",
+"perl5_032python-gi (<2)"
+]
+},
+{
+"in": "python2-six(<2) ",
+"out": [
+"python2-six (<2)"
+]
+},
+{
+"in": ", bar\tpython2-sixbaz-devel))",
+"out": [
+"",
+"bar\tpython2-sixbaz-devel))"
+]
+},
+{
+"in": "baz-devel\t",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "(>= 1.0)bar\t((<2)python-gi",
+"out": [
+"bar ((<2)",
+"python27-gi"
+]
+},
+{
+"in": "(), python-gi",
+"out": [
+"()",
+"python-gi"
+]
+},
+{
+"in": "foo),\tbar  ",
+"out": [
+"bar",
+"foo)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "bar(<2)foopython2-six,",
+"out": [
+"",
+"bar(<2)foopython2-six"
+]
+},
+{
+"in": "foo(>= 1.0)(>= 1.0)\tpython-gi",
+"out": [
+"foo (>= 1.0)",
+"python27-gi"
+]
+},
+{
+"in": "\tpython2-sixperl5_032(<2)foolibx (= 1.2)python-gi",
+"out": [
+"foolibx (= 1.2)",
+"python2-sixperl5_032 (<2)",
+"python27-gi"
+]
+},
+{
+"in": "libx (= 1.2)python2-six   ),",
+"out": [
+"",
+"libx (= 1.2)python2-six   )"
+]
+},
+{
+"in": ",foopython-gi,",
+"out": [
+"",
+"foopython-gi"
+]
+},
+{
+"in": "python-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  )(>= 1.0)perl5_032bar",
+"out": [
+") (>= 1.0)",
+"perl5_032bar"
+]
+},
+{
+"in": "(>= 1.0),), ",
+"out": [
+"",
+"(>= 1.0)",
+")"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2)libx (= 1.2) perl5_032perl5_032\tbar",
+"out": [
+"bar",
+"libx (= 1.2)",
+"perl5_032perl5_032"
+]
+},
+{
+"in": " \t,",
+"out": [
+""
+]
+},
+{
+"in": "(<2)bar,",
+"out": [
+"",
+"(<2)bar"
+]
+},
+{
+"in": "barpython2-sixlibx (= 1.2)",
+"out": [
+"barpython2-sixlibx (= 1.2)"
+]
+},
+{
+"in": "perl5_032,perl5_032python2-sixlibx (= 1.2)perl5_032",
+"out": [
+"perl5_032",
+"perl5_032python2-sixlibx (= 1.2)perl5_032"
+]
+},
+{
+"in": ", \t ",
+"out": [
+""
+]
+},
+{
+"in": ",(libx (= 1.2)(>= 1.0)(<2)libx (= 1.2)  ",
+"out": [
+"",
+"(libx (= 1.2)(>= 1.0)(<2)libx (= 1.2)"
+]
+},
+{
+"in": "(  ,(bar((>= 1.0)\t",
+"out": [
+"(",
+"(bar((>= 1.0)"
+]
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": "libx (= 1.2)(<2)(<2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "baz-devel    \tbar",
+"out": [
+"bar",
+"baz-devel"
+]
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": ",bar",
+"out": [
+"",
+"bar"
+]
+},
+{
+"in": "\t)((>= 1.0)bar",
+"out": [
+") ((>= 1.0)",
+"bar"
+]
+},
+{
+"in": "python2-six(<2)python-gi, ,",
+"out": [
+"",
+"python2-six(<2)python-gi"
+]
+},
+{
+"in": ", libx (= 1.2)baz-devel",
+"out": [
+"",
+"libx (= 1.2)baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "bar(<2)\t(>= 1.0)python-gibar, (>= 1.0)",
+"out": [
+"(>= 1.0)",
+"bar(<2)\t(>= 1.0)python-gibar"
+]
+},
+{
+"in": "(<2)foo, baz-devel((>= 1.0)",
+"out": [
+"(<2)foo",
+"baz-devel((>= 1.0)"
+]
+},
+{
+"in": "foopython-gi)(>= 1.0)",
+"out": [
+"foopython-gi) (>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0)bar)",
+"out": [
+"bar)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "((",
+"out": []
+},
+{
+"in": " baz-develfoo",
+"out": [
+"baz-develfoo"
+]
+},
+{
+"in": "baz-devel((    ",
+"out": [
+"baz-devel(("
+]
+},
+{
+"in": "(>= 1.0),\t",
+"out": [
+"",
+"(>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\t   baz-develbaz-devel, (<2)",
+"out": [
+"(<2)",
+"baz-develbaz-devel"
+]
+},
+{
+"in": "baz-develfoo,libx (= 1.2),baz-develfoo",
+"out": [
+"baz-develfoo",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python2-six(>= 1.0)\tpython2-six  , ",
+"out": [
+"",
+"python2-six(>= 1.0)\tpython2-six"
+]
+},
+{
+"in": "perl5_032(>= 1.0)libx (= 1.2)libx (= 1.2))(<2)), ",
+"out": [
+"",
+"perl5_032(>= 1.0)libx (= 1.2)libx (= 1.2))(<2))"
+]
+},
+{
+"in": "python2-sixbaz-develpython-gi,,(<2)foo",
+"out": [
+"",
+"(<2)foo",
+"python2-sixbaz-develpython-gi"
+]
+},
+{
+"in": "  python2-sixlibx (= 1.2)(",
+"out": [
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": ")python-gi",
+"out": [
+")python-gi"
+]
+},
+{
+"in": "(>= 1.0)foofoo, \tlibx (= 1.2)",
+"out": [
+"(>= 1.0)foofoo",
+"libx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six, libx (= 1.2)  ",
+"out": [
+"libx (= 1.2)",
+"python2-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ",   (>= 1.0)baz-devel",
+"out": [
+"",
+"(>= 1.0)baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "foo(>= 1.0) ,libx (= 1.2)perl5_032",
+"out": [
+"foo(>= 1.0)",
+"libx (= 1.2)perl5_032"
+]
+},
+{
+"in": "python2-sixfoo\t(<2)",
+"out": [
+"python2-sixfoo (<2)"
+]
+},
+{
+"in": "perl5_032python2-sixbaz-devel, (>= 1.0)python-gi",
+"out": [
+"(>= 1.0)python-gi",
+"perl5_032python2-sixbaz-devel"
+]
+},
+{
+"in": ",barpython-gi) (>= 1.0))",
+"out": [
+"",
+"barpython-gi) (>= 1.0))"
+]
+},
+{
+"in": "\tfoopython-gi)foo(>= 1.0)(>= 1.0), ",
+"out": [
+"",
+"foopython-gi)foo(>= 1.0)(>= 1.0)"
+]
+},
+{
+"in": "\tlibx (= 1.2)baz-devel, (",
+"out": [
+"(",
+"libx (= 1.2)baz-devel"
+]
+},
+{
+"in": "python2-six(libx (= 1.2)foo foo",
+"out": [
+"foo",
+"python2-six (libx (= 1.2)"
+]
+},
+{
+"in": "\t(<2)python2-six(>= 1.0)(<2)(>= 1.0)perl5_032libx (= 1.2)",
+"out": [
+"perl5_032libx (= 1.2)",
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ")foolibx (= 1.2)baz-devel",
+"out": [
+")foolibx (= 1.2)",
+"baz-devel"
+]
+},
+{
+"in": ")(bar",
+"out": [
+")(bar"
+]
+},
+{
+"in": "(\t    python2-six  ",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": ",    baz-devel\tbar",
+"out": [
+"",
+"baz-devel\tbar"
+]
+},
+{
+"in": "\tfoo",
+"out": [
+"foo"
+]
+},
+{
+"in": "foo(foo",
+"out": [
+"foo(foo"
+]
+},
+{
+"in": ")libx (= 1.2)baz-devel)(python2-six(<2)",
+"out": [
+")libx (= 1.2)",
+"baz-devel) (python2-six(<2)"
+]
+},
+{
+"in": "libx (= 1.2),(perl5_032foo)(<2)",
+"out": [
+"(perl5_032foo)(<2)",
+"libx (= 1.2)"
+]
+},
+{
+"in": "  (<2)perl5_032foo\t  python2-six",
+"out": [
+"perl5_032foo",
+"python27-six"
+]
+},
+{
+"in": "baz-devel(baz-develperl5_032\t\t(>= 1.0)",
+"out": [
+"baz-devel (baz-develperl5_032\t\t(>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ",,)perl5_032python-gibar",
+"out": [
+"",
+")perl5_032python-gibar"
+]
+},
+{
+"in": "\t(<2)  foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "barfoo(>= 1.0)",
+"out": [
+"barfoo (>= 1.0)"
+]
+},
+{
+"in": "((<2)baz-develfooperl5_032",
+"out": [
+"baz-develfooperl5_032"
+]
+},
+{
+"in": "python-gi  foo\tperl5_032",
+"out": [
+"foo",
+"perl5_032",
+"python27-gi"
+]
+},
+{
+"in": "(>= 1.0)(<2)baz-devellibx (= 1.2)foolibx (= 1.2)  )",
+"out": [
+")",
+"baz-devellibx (= 1.2)",
+"foolibx (= 1.2)"
+]
+},
+{
+"in": "(,bar,    python-gi(>= 1.0)",
+"out": [
+"(",
+"bar",
+"python-gi(>= 1.0)"
+]
+},
+{
+"in": ")bar  python2-six",
+"out": [
+")bar",
+"python27-six"
+]
+},
+{
+"in": ",baz-devel",
+"out": [
+"",
+"baz-devel"
+]
+},
+{
+"in": "   (libx (= 1.2)",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ", (\t",
+"out": [
+"",
+"("
+]
+},
+{
+"in": "python-giperl5_032 \t\t",
+"out": [
+"python-giperl5_032"
+]
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "(<2)libx (= 1.2)python2-sixbar\t\t",
+"out": [
+"libx (= 1.2)",
+"python2-sixbar"
+]
+},
+{
+"in": ")foobar(  ",
+"out": [
+")foobar("
+]
+},
+{
+"in": "baz-devel(<2)\t(>= 1.0)",
+"out": [
+"baz-devel (<2)"
+]
+},
+{
+"in": "python2-six\t  ,\tfoobaz-devel",
+"out": [
+"foobaz-devel",
+"python2-six"
+]
+},
+{
+"in": "(<2)python2-sixlibx (= 1.2)(>= 1.0)(((>= 1.0)",
+"out": [
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": "python2-sixlibx (= 1.2)python-gipython-gi(<2) ",
+"out": [
+"python-gipython-gi (<2)",
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": ",",
+"out": [
+""
+]
+},
+{
+"in": "python2-six\t)python2-sixpython2-sixlibx (= 1.2)(<2)(",
+"out": [
+")python2-sixpython2-sixlibx (= 1.2)",
+"python27-six"
+]
+},
+{
+"in": ",libx (= 1.2)",
+"out": [
+"",
+"libx (= 1.2)"
+]
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": ")perl5_032python2-six, \t, libx (= 1.2)python-gi",
+"out": [
+"",
+")perl5_032python2-six",
+"libx (= 1.2)python-gi"
+]
+},
+{
+"in": "perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "(>= 1.0)  ",
+"out": []
+},
+{
+"in": ")\t",
+"out": [
+")"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gilibx (= 1.2)python-gi))baz-devel, (",
+"out": [
+"(",
+"python-gilibx (= 1.2)python-gi))baz-devel"
+]
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": "baz-devel  baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "python-gi(>= 1.0)perl5_032",
+"out": [
+"perl5_032",
+"python-gi (>= 1.0)"
+]
+},
+{
+"in": "  (>= 1.0) python2-sixbaz-devel",
+"out": [
+"python2-sixbaz-devel"
+]
+},
+{
+"in": "perl5_032(<2) ",
+"out": [
+"perl5_032 (<2)"
+]
+},
+{
+"in": "baz-develpython-gi",
+"out": [
+"baz-develpython-gi"
+]
+},
+{
+"in": "python2-six(>= 1.0)(>= 1.0)foolibx (= 1.2)(<2)foo",
+"out": [
+"foo",
+"foolibx (= 1.2)",
+"python2-six (>= 1.0)"
+]
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "baz-develbaz-develperl5_032python2-six, \tbar",
+"out": [
+"bar",
+"baz-develbaz-develperl5_032python2-six"
+]
+},
+{
+"in": ") \t)libx (= 1.2)",
+"out": [
+")",
+")libx (= 1.2)"
+]
+},
+{
+"in": "  )",
+"out": [
+")"
+]
+},
+{
+"in": "python-gi,\t,perl5_032",
+"out": [
+"",
+"perl5_032",
+"python-gi"
+]
+},
+{
+"in": " libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "python2-six\t",
+"out": [
+"python27-six"
+]
+},
+{
+"in": " python-gi, libx (= 1.2)python-gi(perl5_032",
+"out": [
+"libx (= 1.2)python-gi(perl5_032",
+"python-gi"
+]
+},
+{
+"in": "(<2)foolibx (= 1.2), bar()",
+"out": [
+"(<2)foolibx (= 1.2)",
+"bar()"
+]
+},
+{
+"in": "foo  \t",
+"out": [
+"foo"
+]
+},
+{
+"in": "(",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)libx (= 1.2)), ",
+"out": [
+"",
+"(<2)libx (= 1.2))"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": ",python-gi",
+"out": [
+"",
+"python-gi"
+]
+},
+{
+"in": " python-gi(>= 1.0)baz-devel, python2-six(<2)bar",
+"out": [
+"python-gi(>= 1.0)baz-devel",
+"python2-six(<2)bar"
+]
+},
+{
+"in": "\t)",
+"out": [
+")"
+]
+},
+{
+"in": "baz-develpython-gilibx (= 1.2),(<2)",
+"out": [
+"(<2)",
+"baz-develpython-gilibx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  bar(<2)",
+"out": [
+"bar (<2)"
+]
+},
+{
+"in": ")libx (= 1.2)python-gi,libx (= 1.2)(<2)",
+"out": [
+")libx (= 1.2)python-gi",
+"libx (= 1.2)(<2)"
+]
+},
+{
+"in": "libx (= 1.2)libx (= 1.2)python2-six)",
+"out": [
+"libx (= 1.2)",
+"python2-six)"
+]
+},
+{
+"in": "perl5_032,)(>= 1.0)",
+"out": [
+")(>= 1.0)",
+"perl5_032"
+]
+},
+{
+"in": "perl5_032barbar, python2-six",
+"out": [
+"perl5_032barbar",
+"python2-six"
+]
+},
+{
+"in": "perl5_032",
+"out": [
+"perl5_032"
+]
+},
+{
+"in": "python-gilibx (= 1.2)  ,  ",
+"out": [
+"",
+"python-gilibx (= 1.2)"
+]
+},
+{
+"in": "\tpython2-sixlibx (= 1.2),libx (= 1.2)(<2)",
+"out": [
+"libx (= 1.2)(<2)",
+"python2-sixlibx (= 1.2)"
+]
+},
+{
+"in": ",baz-devel",
+"out": [
+"",
+"baz-devel"
+]
+},
+{
+"in": "perl5_032barpython-giperl5_032(>= 1.0)libx (= 1.2)",
+"out": [
+"libx (= 1.2)",
+"perl5_032barpython-giperl5_032 (>= 1.0)"
+]
+},
+{
+"in": ")(<2)libx (= 1.2)\t foo python-gi",
+"out": [
+") (<2)",
+"foo",
+"libx (= 1.2)",
+"python27-gi"
+]
+},
+{
+"in": "(<2)(<2) (  python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "  perl5_032python-gilibx (= 1.2)",
+"out": [
+"perl5_032python-gilibx (= 1.2)"
+]
+},
+{
+"in": "libx (= 1.2)\tbaz-devel\t(<2)python-gi\t",
+"out": [
+"baz-devel (<2)",
+"libx (= 1.2)",
+"python27-gi"
+]
+},
+{
+"in": "\tpython2-six(>= 1.0),(<2) python-gi",
+"out": [
+"(<2) python-gi",
+"python2-six(>= 1.0)"
+]
+},
+{
+"in": "(>= 1.0))python-gi",
+"out": [
+")python-gi"
+]
+},
+{
+"in": "  baz-devellibx (= 1.2)(",
+"out": [
+"baz-devellibx (= 1.2)"
+]
+},
+{
+"in": "perl5_032,(python2-six  barpython-gi, ",
+"out": [
+"",
+"(python2-six  barpython-gi",
+"perl5_032"
+]
+},
+{
+"in": "python-gibaz-devel)",
+"out": [
+"python-gibaz-devel)"
+]
+},
+{
+"in": "((",
+"out": []
+},
+{
+"in": "\t(,   (<2)",
+"out": [
+"(",
+"(<2)"
+]
+},
+{
+"in": ")  )(>= 1.0)foo",
+"out": [
+") (>= 1.0)",
+"foo"
+]
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "barpython-gi",
+"out": [
+"barpython-gi"
+]
+},
+{
+"in": "  perl5_032perl5_032(<2), baz-develperl5_032,",
+"out": [
+"",
+"baz-develperl5_032",
+"perl5_032perl5_032(<2)"
+]
+},
+{
+"in": "(>= 1.0), \t)(\t  python-gi",
+"out": [
+"(>= 1.0)",
+")(\t  python-gi"
+]
+},
+{
+"in": "  perl5_032, ((<2)(\t\t",
+"out": [
+"((<2)(",
+"perl5_032"
+]
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "\tperl5_032(>= 1.0)libx (= 1.2)",
+"out": [
+"libx (= 1.2)",
+"perl5_032 (>= 1.0)"
+]
+},
+{
+"in": "\tbaz-devel,libx (= 1.2)foo",
+"out": [
+"baz-devel",
+"libx (= 1.2)foo"
+]
+},
+{
+"in": "python-gipython2-six\t(,  libx (= 1.2),",
+"out": [
+"",
+"libx (= 1.2)",
+"python-gipython2-six\t("
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python2-six  \t,foo",
+"out": [
+"foo",
+"python2-six"
+]
+},
+{
+"in": ", bar",
+"out": [
+"",
+"bar"
+]
+},
+{
+"in": "perl5_032(,python-gibar(<2)baz-devel",
+"out": [
+"perl5_032(",
+"python-gibar(<2)baz-devel"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  python2-six,perl5_032, ",
+"out": [
+"",
+"perl5_032",
+"python2-six"
+]
+},
+{
+"in": ", ,)perl5_032\t",
+"out": [
+"",
+")perl5_032"
+]
+},
+{
+"in": "python-gi ",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": ",  )python-gi,(<2)",
+"out": [
+"",
+"(<2)",
+")python-gi"
+]
+},
+{
+"in": "(<2)python-gi , ",
+"out": [
+"",
+"(<2)python-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "  barbaz-devel(, , ,",
+"out": [
+"",
+"barbaz-devel("
+]
+},
+{
+"in": ")libx (= 1.2)baz-devel(<2)baz-develperl5_032bar\t",
+"out": [
+")libx (= 1.2)",
+"baz-devel (<2)",
+"baz-develperl5_032bar"
+]
+},
+{
+"in": "\t(<2), ,(<2)\t  foo",
+"out": [
+"",
+"(<2)",
+"(<2)\t  foo"
+]
+},
+{
+"in": "(, python-gipython2-six",
+"out": [
+"(",
+"python-gipython2-six"
+]
+},
+{
+"in": "baz-devel,perl5_032python-gi,foo",
+"out": [
+"baz-devel",
+"foo",
+"perl5_032python-gi"
+]
+},
+{
+"in": "  bar(<2)baz-devel)foopython2-six",
+"out": [
+"bar (<2)",
+"baz-devel)foopython2-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "foo,  ),(<2)  ",
+"out": [
+"(<2)",
+")",
+"foo"
+]
+},
+{
+"in": "python2-sixfoo(  libx (= 1.2)), , ",
+"out": [
+"",
+"python2-sixfoo(  libx (= 1.2))"
+]
+},
+{
+"in": "foo,foo",
+"out": [
+"foo"
+]
+},
+{
+"in": "   ",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " (>= 1.0)(>= 1.0)bar, (python-gi ",
+"out": [
+"(>= 1.0)(>= 1.0)bar",
+"(python-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "perl5_032foopython2-six",
+"out": [
+"perl5_032foopython2-six"
+]
+},
+{
+"in": " (python-gi ",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "((>= 1.0))(>= 1.0)(<2)perl5_032)perl5_032",
+"out": [
+") (>= 1.0)",
+"perl5_032)perl5_032"
+]
+},
+{
+"in": "foo(<2)   ",
+"out": [
+"foo (<2)"
+]
+},
+{
+"in": "(>= 1.0)python2-six (>= 1.0)python-gi",
+"out": [
+"python2-six (>= 1.0)",
+"python27-gi"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "libx (= 1.2), (foo(>= 1.0)(baz-devel",
+"out": [
+"(foo(>= 1.0)(baz-devel",
+"libx (= 1.2)"
+]
+},
+{
+"in": ", (>= 1.0)libx (= 1.2)(<2) ",
+"out": [
+"",
+"(>= 1.0)libx (= 1.2)(<2)"
+]
+},
+{
+"in": "baz-develbar, )baz-devel\t(<2)",
+"out": [
+")baz-devel\t(<2)",
+"baz-develbar"
+]
+},
+{
+"in": ", , ",
+"out": [
+""
+]
+},
+{
+"in": ", \t ",
+"out": [
+""
+]
+},
+{
+"in": "python-gilibx (= 1.2)perl5_032( ",
+"out": [
+"perl5_032(",
+"python-gilibx (= 1.2)"
+]
+},
+{
+"in": ",",
+"out": [
+""
+]
+},
+{
+"in": "foobaz-devel",
+"out": [
+"foobaz-devel"
+]
+},
+{
+"in": "( libx (= 1.2)python2-six(>= 1.0)bar ,",
+"out": [
+"",
+"( libx (= 1.2)python2-six(>= 1.0)bar"
+]
+},
+{
+"in": "libx (= 1.2) ",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": ", (foo",
+"out": [
+"",
+"(foo"
+]
+},
+{
+"in": "bar(<2)",
+"out": [
+"bar (<2)"
+]
+},
+{
+"in": "(<2)",
+"out": []
+},
+{
+"in": "(<2)python-gi(<2),perl5_032  (,",
+"out": [
+"",
+"(<2)python-gi(<2)",
+"perl5_032  ("
+]
+},
+{
+"in": "))\tbaz-devel",
+"out": [
+"))",
+"baz-devel"
+]
+},
+{
+"in": "(",
+"out": []
+},
+{
+"in": ")  python2-sixperl5_032(>= 1.0)",
+"out": [
+")",
+"python2-sixperl5_032 (>= 1.0)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": "libx (= 1.2)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0)\t,baz-devel,",
+"out": [
+"",
+"(>= 1.0)",
+"baz-devel"
+]
+},
+{
+"in": "(python-gi( baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "\tlibx (= 1.2)barperl5_032",
+"out": [
+"barperl5_032",
+"libx (= 1.2)"
+]
+},
+{
+"in": "(>= 1.0)foo(>= 1.0)",
+"out": [
+"foo (>= 1.0)"
+]
+},
+{
+"in": "(<2), , ",
+"out": [
+"",
+"(<2)"
+]
+},
+{
+"in": ")(<2)foofoo",
+"out": [
+") (<2)",
+"foofoo"
+]
+},
+{
+"in": "  ( perl5_032bar  ,   ",
+"out": [
+"",
+"( perl5_032bar"
+]
+},
+{
+"in": " barbar",
+"out": [
+"barbar"
+]
+},
+{
+"in": "libx (= 1.2), )",
+"out": [
+")",
+"libx (= 1.2)"
+]
+},
+{
+"in": "baz-devel baz-devel,libx (= 1.2)python2-six",
+"out": [
+"baz-devel baz-devel",
+"libx (= 1.2)python2-six"
+]
+},
+{
+"in": ", foobarlibx (= 1.2)",
+"out": [
+"",
+"foobarlibx (= 1.2)"
+]
+},
+{
+"in": "libx (= 1.2)(  )(>= 1.0)",
+"out": [
+"libx (= 1.2)"
+]
+},
+{
+"in": "perl5_032(<2)baz-develfoofoolibx (= 1.2)",
+"out": [
+"baz-develfoofoolibx (= 1.2)",
+"perl5_032 (<2)"
+]
+},
+{
+"in": "\tlibx (= 1.2))baz-develpython-gi  perl5_032baz-devel",
+"out": [
+")baz-develpython-gi",
+"libx (= 1.2)",
+"perl5_032baz-devel"
+]
+},
+{
+"in": "(python-gilibx (= 1.2)baz-develpython2-six",
+"out": [
+"baz-develpython2-six"
+]
+},
+{
+"in": "baz-devel, ,,perl5_032)\t",
+"out": [
+"",
+"baz-devel",
+"perl5_032)"
+]
+},
+{
+"in": ")perl5_032foo",
+"out": [
+")perl5_032foo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "python-gi)\tfoopython-gi, , ",
+"out": [
+"",
+"python-gi)\tfoopython-gi"
+]
+},
+{
+"in": ", , ",
+"out": [
+""
+]
+},
+{
+"in": ")foopython2-six",
+"out": [
+")foopython2-six"
+]
+},
+{
+"in": ", ",
+"out": [
+""
+]
+},
+{
+"in": ")",
+"out": [
+")"
+]
+},
+{
+"in": "foopython-gi(>= 1.0)(baz-develpython2-six(>= 1.0)python-gi",
+"out": [
+"foopython-gi (>= 1.0)",
+"python27-gi"
+]
+},
+{
+"in": "  ",
+"out": []
+},
+{
+"in": "\t(<2)),bar)(<2)(",
+"out": [
+"(<2))",
+"bar)(<2)("
+]
+},
+{
+"in": "perl5_032 (\t",
+"out": [
+"perl5_032 ("
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\tlibx (= 1.2),  , ",
+"out": [
+"",
+"libx (= 1.2)"
+]
+},
+{
+"in": "python2-six  foo ,",
+"out": [
+"",
+"python2-six  foo"
+]
+},
+{
+"in": "python2-six",
+"out": [
+"python27-six"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "foo(<2)((>= 1.0)((",
+"out": [
+"foo (<2)"
+]
+},
+{
+"in": "foo, python2-sixpython2-sixbar(python2-six(<2)",
+"out": [
+"foo",
+"python2-sixpython2-sixbar(python2-six(<2)"
+]
+},
+{
+"in": "(>= 1.0),baz-develbarpython-gi, ",
+"out": [
+"",
+"(>= 1.0)",
+"baz-develbarpython-gi"
+]
+},
+{
+"in": "python2-sixpython-gi(<2)bar\t  python-gi(",
+"out": [
+"bar",
+"python-gi(",
+"python2-sixpython-gi (<2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": " (",
+"out": []
+},
+{
+"in": " barbarpython2-six(",
+"out": [
+"barbarpython2-six("
+]
+},
+{
+"in": ", foolibx (= 1.2)perl5_032,bar",
+"out": [
+"",
+"bar",
+"foolibx (= 1.2)perl5_032"
+]
+},
+{
+"in": "barlibx (= 1.2)",
+"out": [
+"barlibx (= 1.2)"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "\tpython-gi",
+"out": [
+"python27-gi"
+]
+},
+{
+"in": "python-gi  perl5_032  python-giperl5_032)(<2)",
+"out": [
+"perl5_032",
+"python-giperl5_032) (<2)",
+"python27-gi"
+]
+},
+{
+"in": "((<2)bar",
+"out": [
+"bar"
+]
+},
+{
+"in": "(<2)foo ,, ",
+"out": [
+"",
+"(<2)foo"
+]
+},
+{
+"in": ", , foo,python-gibaz-devel",
+"out": [
+"",
+"foo",
+"python-gibaz-devel"
+]
+},
+{
+"in": "libx (= 1.2)bar(>= 1.0)libx (= 1.2), foo",
+"out": [
+"foo",
+"libx (= 1.2)bar(>= 1.0)libx (= 1.2)"
+]
+},
+{
+"in": "perl5_032(<2)  libx (= 1.2)(<2)baz-develbar",
+"out": [
+"baz-develbar",
+"libx (= 1.2)",
+"perl5_032 (<2)"
+]
+},
+{
+"in": "baz-devel(, (python2-six(<2))",
+"out": [
+"(python2-six(<2))",
+"baz-devel("
+]
+},
+{
+"in": "\t",
+"out": []
+},
+{
+"in": "(<2)(\tlibx (= 1.2)  ",
+"out": []
+},
+{
+"in": "libx (= 1.2)foolibx (= 1.2)baz-devel(>= 1.0) python2-sixfoo",
+"out": [
+"baz-devel (>= 1.0)",
+"foolibx (= 1.2)",
+"libx (= 1.2)",
+"python2-sixfoo"
+]
+},
+{
+"in": "(>= 1.0),",
+"out": [
+"",
+"(>= 1.0)"
+]
+},
+{
+"in": "\t)(, ",
+"out": [
+"",
+")("
+]
+},
+{
+"in": "python-gi\tpython-gi, \t, foo",
+"out": [
+"",
+"foo",
+"python-gi\tpython-gi"
+]
+},
+{
+"in": "perl5_032perl5_032barpython2-sixbaz-develbar",
+"out": [
+"perl5_032perl5_032barpython2-sixbaz-develbar"
+]
+},
+{
+"in": "perl5_032(python2-six\tfoo",
+"out": [
+"foo",
+"perl5_032(python2-six"
+]
+},
+{
+"in": "\tpython2-sixbaz-devel(",
+"out": [
+"python2-sixbaz-devel("
+]
+},
+{
+"in": "baz-devel(<2) foo)python-gi\t",
+"out": [
+"baz-devel (<2)",
+"foo)python-gi"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": ",\t\tfoo(<2)",
+"out": [
+"",
+"foo(<2)"
+]
+},
+{
+"in": "barfoo  ,))baz-devel",
+"out": [
+"))baz-devel",
+"barfoo"
+]
+},
+{
+"in": "baz-devel,",
+"out": [
+"",
+"baz-devel"
+]
+},
+{
+"in": "fooperl5_032), bar",
+"out": [
+"bar",
+"fooperl5_032)"
+]
+},
+{
+"in": "  baz-devel",
+"out": [
+"baz-devel"
+]
+},
+{
+"in": "(>= 1.0)",
+"out": []
+},
+{
+"in": ",\t",
+"out": [
+""
+]
+},
+{
+"in": "python2-six\t",
+"out": [
+"python27-six"
+]
+},
+{
+"in": " barlibx (= 1.2)foo, ) ",
+"out": [
+")",
+"barlibx (= 1.2)foo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "(<2)perl5_032libx (= 1.2), foofoo",
+"out": [
+"(<2)perl5_032libx (= 1.2)",
+"foofoo"
+]
+},
+{
+"in": "",
+"out": []
+},
+{
+"in": "a b c",
+"out": [
+"a",
+"b",
+"c"
+]
+},
+{
+"in": "b, a, c",
+"out": [
+"a",
+"b",
+"c"
+]
+},
+{
+"in": "a (>= 1) b (< 2) (> 3)",
+"out": [
+"a (>= 1)",
+"b (< 2)"
+]
+},
+{
+"in": "(>= 1) a",
+"out": [
+"a"
+]
+},
+{
+"in": "python-gi python-cairo",
+"out": [
+"python27-cairo",
+"python27-gi"
+]
+}
+]

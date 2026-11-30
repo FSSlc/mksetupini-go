@@ -1,0 +1,79 @@
+# mksetupini-go
+
+用 Go 重写的 [calm](https://cygwin.com/git/?p=cygwin-apps/calm.git) `mksetupini`：扫描本地 Cygwin 发布目录（tar 包 + `.hint` 文件），生成 `setup.ini`，供 `setup-x86_64.exe` 作为本地源使用。
+
+只包含“生成索引”这一项功能；不含签名、上传、vault、维护者数据库等 calm 的其他部分。
+
+## 特点
+
+- 纯 Go、`CGO_ENABLED=0` 静态编译，单个二进制，不依赖 glibc / Python，可直接在 CentOS 7（内核 3.10）上运行
+- 输出与 calm 逐字节一致（时间戳行除外），命令行参数兼容
+- 支持 `.tar.xz / .zst / .gz / .bz2`（`.lzma` 与 calm 一样会报 NotImplementedError 但不影响生成）
+- 读取 `sha512.sum`（存在时直接用其中的校验值，否则现算）
+
+## 编译
+
+```sh
+./build.sh 0.1.0          # 产出 dist/mksetupini-linux-amd64 等静态二进制
+go test ./...             # 单元 + 与 calm 的金标准对比测试
+```
+
+需要 Go ≥ 1.25（编译机即可，目标机不需要 Go）。
+
+## 用法
+
+```sh
+mksetupini --arch x86_64 --releasearea /srv/cygwin --inifile /srv/cygwin/x86_64/setup.ini \
+           --compress xz,zst --setup-version 2.941
+```
+
+目录结构与官方镜像一致：
+
+```
+/srv/cygwin/
+  x86_64/release/<包>/<包>-<版本>-<发布>[-x86_64].tar.xz  + 同名 .hint
+  noarch/release/...
+  src/release/...            （源码包也可以放在 x86_64/release 下）
+```
+
+| 参数 | 说明 |
+|---|---|
+| `--arch` | `x86_64`、`aarch64` 或 `x86`（必填） |
+| `-u, --inifile` | 输出文件（必填） |
+| `--releasearea` | 发布目录根，默认 `/var/ftp/pub/cygwin` |
+| `--disable-check` | 关闭检查，可逗号分隔或重复：`missing-curr, missing-depended-package, missing-obsoleted-package, missing-required-package, curr-most-recent, missing-build-depended-package` |
+| `--ignore-errors` | 读包阶段出错时仍继续 |
+| `--release` / `--setup-version` | 写入 `release:` / `setup-version:` |
+| `--stats` | 打印分类统计 |
+| `-v` / `-vv` | 显示 INFO / DEBUG 日志 |
+| `--compress xz,zst,bz2` | 额外生成 `setup.xz` 等（setup.exe 会优先下载压缩版） |
+| `--no-aarch64-restriction` | calm 目前会在 aarch64 上隐藏非 base 相关包，加此参数可取消 |
+| `--timestamp` | 固定生成时间（也读取 `$SOURCE_DATE_EPOCH`），便于复现 |
+
+客户端：`setup-x86_64.exe -X -s file:///...` 或 http 地址。`-X` 跳过签名校验（本工具不生成 `setup.ini.sig`）。
+
+## 与 calm 的差异
+
+| 项目 | 说明 |
+|---|---|
+| `--pkglist`、`--spell` | 未实现（依赖维护者数据库 / 拼写词典） |
+| license SPDX 校验 | 未实现（calm 也只在装了 license_expression 时做，不影响 setup.ini 内容） |
+| calm 会崩溃的几处 | 改为正常报错：hint 中有 ldesc 但缺 sdesc；`replace-versions` 列出了可安装版本；`--stats` |
+| “source has no non-empty install tarfiles” | calm 在该消息里引用了错误的变量，打印的版本号不对；这里打印正确的版本 |
+| 遍历顺序 | 目录按名称排序遍历（calm 依赖文件系统顺序），只影响日志顺序 |
+
+## 测试
+
+- `testdata/calm/`：calm 自带测试仓库 + calm 生成的期望输出（x86_64 / aarch64 / 严格模式日志）
+- `testdata/fixtures/`：calm 对 3000+ 组版本比较、1500 组依赖串、2500 个 hint 文件的输出
+- `testdata/tarcases/`：47 个压缩包边界用例（空包、截断、扩展名不符等）
+- `testdata/gen/`：随机仓库生成器 + 与 calm 的差分测试脚本 `difftest.sh`
+
+许可证：calm 为 MIT 许可，本移植沿用 MIT。
+
+## 真实数据验证
+
+从 mirrors.kernel.org 取 2379 个真实 Cygwin 包（9761 个 .hint/小包 + 按真实大小占位的大包）组成 x86_64 发布目录，calm 与本工具生成的 setup.ini **逐字节一致**，日志一致；本工具耗时约 1.5 秒。
+
+与官方 setup.ini 相比，唯一的系统性差别是官方会给无人维护的包追加 `Unmaintained` 分类（来自维护者列表 `--pkglist`，本工具未实现）；另外官方镜像不发布 `override.hint`，所以镜像下来的目录生成不出 `replace-versions:`。
+

@@ -1,0 +1,318 @@
+[
+ {
+  "file": "empty.tar.xz",
+  "size": 108,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "empty.tar.gz",
+  "size": 45,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "empty.tar.bz2",
+  "size": 46,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "empty.tar.zst",
+  "size": 19,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "empty.tar.lzma",
+  "size": 63,
+  "empty": false,
+  "log": [
+   "exception NotImplementedError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "empty-plain.tar.xz",
+  "size": 10240,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "one.tar.xz",
+  "size": 152,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "one.tar.gz",
+  "size": 98,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "one.tar.bz2",
+  "size": 98,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "one.tar.zst",
+  "size": 76,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "one.tar.lzma",
+  "size": 104,
+  "empty": false,
+  "log": [
+   "exception NotImplementedError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "one-plain.tar.xz",
+  "size": 10240,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "dir.tar.xz",
+  "size": 140,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "dir.tar.gz",
+  "size": 82,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "dir.tar.bz2",
+  "size": 93,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "dir.tar.zst",
+  "size": 65,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "dir.tar.lzma",
+  "size": 95,
+  "empty": false,
+  "log": [
+   "exception NotImplementedError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "dir-plain.tar.xz",
+  "size": 10240,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "zero512.tar.xz",
+  "size": 72,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "zero512.tar.gz",
+  "size": 26,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "zero512.tar.bz2",
+  "size": 41,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "zero512.tar.zst",
+  "size": 19,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "zero512.tar.lzma",
+  "size": 27,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "zero512-plain.tar.xz",
+  "size": 512,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "nothing.tar.xz",
+  "size": 32,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "nothing.tar.gz",
+  "size": 20,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "nothing.tar.bz2",
+  "size": 14,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "nothing.tar.zst",
+  "size": 9,
+  "empty": true,
+  "log": [
+   "tar archive <FILE> is too small (9 bytes)"
+  ]
+ },
+ {
+  "file": "nothing.tar.lzma",
+  "size": 23,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "nothing-plain.tar.xz",
+  "size": 0,
+  "empty": true,
+  "log": [
+   "tar archive <FILE> is too small (0 bytes)"
+  ]
+ },
+ {
+  "file": "garbage.tar.xz",
+  "size": 100,
+  "empty": false,
+  "log": [
+   "exception ReadError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "garbage.tar.gz",
+  "size": 53,
+  "empty": false,
+  "log": [
+   "exception ReadError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "garbage.tar.bz2",
+  "size": 80,
+  "empty": false,
+  "log": [
+   "exception ReadError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "garbage.tar.zst",
+  "size": 47,
+  "empty": false,
+  "log": [
+   "exception ReadError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "garbage.tar.lzma",
+  "size": 55,
+  "empty": false,
+  "log": [
+   "exception NotImplementedError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "garbage-plain.tar.xz",
+  "size": 580,
+  "empty": false,
+  "log": [
+   "exception ReadError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "short.tar.xz",
+  "size": 68,
+  "empty": false,
+  "log": [
+   "exception ReadError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "short.tar.gz",
+  "size": 24,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "short.tar.bz2",
+  "size": 39,
+  "empty": false,
+  "log": [
+   "exception ReadError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "short.tar.zst",
+  "size": 17,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "short.tar.lzma",
+  "size": 26,
+  "empty": true,
+  "log": []
+ },
+ {
+  "file": "short-plain.tar.xz",
+  "size": 100,
+  "empty": false,
+  "log": [
+   "exception ReadError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "tiny.tar.xz",
+  "size": 6,
+  "empty": true,
+  "log": [
+   "tar archive <FILE> is too small (6 bytes)"
+  ]
+ },
+ {
+  "file": "big.tar.xz",
+  "size": 2000,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "mismatch.tar.gz",
+  "size": 148,
+  "empty": false,
+  "log": []
+ },
+ {
+  "file": "mismatch2.tar.zst",
+  "size": 90,
+  "empty": false,
+  "log": [
+   "exception ZstdError while reading <FILE>"
+  ]
+ },
+ {
+  "file": "trunc.tar.gz",
+  "size": 40,
+  "empty": false,
+  "log": [
+   "exception EOFError while reading <FILE>"
+  ]
+ }
+]

@@ -60,7 +60,13 @@ mksetupini --arch x86_64 --releasearea /srv/cygwin --inifile /srv/cygwin/x86_64/
 - 版本号含 `-`、含非法字符、不以数字开头、sdesc 以包名开头：不再算错，只在 `-v` 下提示
 - 缺源码包、新版本时间戳比老版本旧（curr-most-recent）、源码包没有对应安装包、同源包当前版本不一致、空安装包未归入 _obsolete：不再算错，只在 `-v` 下提示
 - 依赖缺失、external-source 不存在、arch 不兼容等：打印警告，继续生成
-- 读包阶段出错（缺 hint、hint 语法错误、文件名不规范等）：跳过受影响的包，其余照常写入 setup.ini
+- 读包阶段（v0.3.0 起全部宽松）：
+  - 目录里没有 .hint、多余文件、目录结构不符：警告，跳过那个目录 / 文件
+  - 包名不规范（含非法字符、`-数字`、以 -src 结尾）：照常读取
+  - 文件名不符合命名约定、某版本有 tar 没 hint、同版本多个 tar / hint、源码包里混了安装包：只跳过那个文件或版本
+  - hint 语法错误（未知键、重复键、sdesc 多行、引号嵌套、非 UTF-8、缺 category/sdesc 等）：照常使用，并自动修正成 setup.exe 能解析的形式（内嵌双引号改单引号、sdesc 合并为一行、缺 category 补 Misc、缺 sdesc 用包名）
+  - override.hint 解析失败：忽略它
+  - 包里一个可用版本都没有：跳过该包
 - 发布目录不存在时直接报错退出（calm 会写出一个空 setup.ini）
 
 ## 与 calm 的差异

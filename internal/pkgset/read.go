@@ -41,7 +41,7 @@ func ReadPackages(relArea string, opts *Options) (Packages, bool) {
 	for _, root := range append([]string{"noarch", "src"}, Arches...) {
 		releasedir := filepath.Join(relArea, root)
 		walk(releasedir, func(dirpath string, files []string) {
-			if collectFilesPackageDir(collected, relArea, dirpath, files, true) {
+			if collectFilesPackageDir(collected, relArea, dirpath, files, opts.Strict) {
 				result = true
 			}
 		})
@@ -232,10 +232,6 @@ func containsRP(list []RepoPath, rp RepoPath) bool {
 func readOnePackage(packages Packages, p, basedir string, files []RepoPath, kind Kind, strict, calmStrict bool) bool {
 	warnings := false
 	errFlag := false
-	// only naming / sdesc checks follow the lenient default; any other
-	// problem while reading a package is an error and the package is skipped
-	namingStrict := calmStrict
-	calmStrict = true
 
 	if !pkgNameRe.MatchString(p) {
 		logx.Log(lvl(calmStrict, true), "package '%s' name contains illegal characters", p)
@@ -349,7 +345,7 @@ func readOnePackage(packages Packages, p, basedir string, files []RepoPath, kind
 
 		if strings.Contains(v, "-") {
 			lvl := logx.ERROR
-			if pastmistakes.Contains(pastmistakes.IllegalCharInVersion[p], v) || !namingStrict {
+			if pastmistakes.Contains(pastmistakes.IllegalCharInVersion[p], v) || !calmStrict {
 				lvl = logx.INFO
 			} else {
 				warnings = true
@@ -358,7 +354,7 @@ func readOnePackage(packages Packages, p, basedir string, files []RepoPath, kind
 		}
 
 		if rs := []rune(v); len(rs) == 0 || !unicode.IsDigit(rs[0]) {
-			if namingStrict {
+			if calmStrict {
 				logx.Error("file '%s' in package '%s' has a version which doesn't start with a digit", f, p)
 				warnings = true
 			} else {
@@ -368,7 +364,7 @@ func readOnePackage(packages Packages, p, basedir string, files []RepoPath, kind
 
 		if !pkgNameRe.MatchString(v) {
 			lvl := logx.ERROR
-			if pastmistakes.Contains(pastmistakes.IllegalCharInVersion[p], v) || !namingStrict {
+			if pastmistakes.Contains(pastmistakes.IllegalCharInVersion[p], v) || !calmStrict {
 				lvl = logx.INFO
 			} else {
 				warnings = true
@@ -454,7 +450,7 @@ func readOnePackage(packages Packages, p, basedir string, files []RepoPath, kind
 			continue
 		}
 
-		warnings = cleanHints(p, pvrHint, warnings, namingStrict)
+		warnings = cleanHints(p, pvrHint, warnings, calmStrict)
 
 		var ovr string
 		if pvrHint.Has("version") {
@@ -518,6 +514,17 @@ func readHints(p, fn string, kind hint.Kind, strict, calmStrict bool) *hint.Hint
 			logx.Error("errors while parsing hints for package '%s'", p)
 			return nil
 		}
+		if len(res.Errors) == 1 && res.Errors[0] == "invalid UTF-8" {
+			// parse again with the bad bytes replaced
+			if data, err := os.ReadFile(fn); err == nil {
+				res2 := hint.Parse([]byte(strings.ToValidUTF8(string(data), "\uFFFD")), kind, strict)
+				for _, l := range res2.Errors {
+					logx.Warning("package '%s': %s", p, l)
+				}
+				res = res2
+			}
+		}
+		repairHints(p, res.Hints, kind)
 	}
 	for _, l := range res.Warnings {
 		logx.Info("package '%s': %s", p, l)
@@ -700,4 +707,42 @@ func sha512File(fn string) string {
 	s := sha512FileHash(fn)
 	logx.Debug("computed sha512 hash for %s is %s", base, s)
 	return s
+}
+
+// repairHints makes hints that failed calm's checks safe to write into
+// setup.ini (lenient mode only).
+func repairHints(p string, h *hint.Hints, kind hint.Kind) {
+	for _, k := range []string{"sdesc", "ldesc", "message"} {
+		if !h.Has(k) {
+			continue
+		}
+		v := h.Str(k)
+		if k == "message" {
+			continue
+		}
+		inner := v
+		if len(inner) >= 2 && strings.HasPrefix(inner, `"`) && strings.HasSuffix(inner, `"`) {
+			inner = inner[1 : len(inner)-1]
+		}
+		// setup.ini has no escape character: an embedded double quote
+		// would end the string early
+		inner = strings.ReplaceAll(inner, `"`, "'")
+		if k == "sdesc" {
+			inner = strings.Join(strings.Fields(inner), " ")
+		}
+		h.SetStr(k, `"`+inner+`"`)
+	}
+	for _, k := range []string{"category", "requires", "depends", "obsoletes", "provides", "conflicts", "build-depends", "external-source", "version", "epoch"} {
+		if h.Has(k) {
+			h.SetStr(k, strings.Join(strings.Fields(h.Str(k)), " "))
+		}
+	}
+	if kind == hint.PVR || kind == hint.SPVR {
+		if !h.Has("category") || pystr.Strip(h.Str("category")) == "" {
+			h.SetStr("category", "Misc")
+		}
+		if !h.Has("sdesc") {
+			h.SetStr("sdesc", `"`+p+`"`)
+		}
+	}
 }

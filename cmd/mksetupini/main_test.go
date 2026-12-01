@@ -166,4 +166,13 @@ func TestLenientDefaultWrites(t *testing.T) {
 	if strings.Contains(stderr.String(), "contains '-' in version") {
 		t.Errorf("'-' in version should be quiet by default")
 	}
+	// hints with syntax problems are repaired and used, not dropped
+	if !strings.Contains(string(b), "\n@ libtextcat\n") {
+		t.Errorf("libtextcat (bad quoting in hint) should be written in lenient mode")
+	}
+	for _, st := range strings.Split(string(b), "\n\n@ ")[1:] {
+		if strings.Count(st, `"`)%2 != 0 {
+			t.Errorf("unbalanced quotes in stanza %q", strings.SplitN(st, "\n", 2)[0])
+		}
+	}
 }

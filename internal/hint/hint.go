@@ -291,9 +291,9 @@ func Typofix(v string) (string, []string) {
 }
 
 var (
-	keyValRe      = regexp.MustCompile(`(?s)^([^:\s\v]+):[\s\v]*(.*)$`)
+	keyValRe      = regexp.MustCompile(`(?s)^([^:` + pystr.ReSpace + `]+):[` + pystr.ReSpace + `]*(.*)$`)
 	sdescDotRe    = regexp.MustCompile(`\."$`)
-	messageRe     = regexp.MustCompile(`^(\S+)\s+(\S)`)
+	messageRe     = regexp.MustCompile(pystr.Re(`^(\S+)\s+(\S)`))
 	quotedSpaceRe = regexp.MustCompile(`^"[ \t]+`)
 )
 

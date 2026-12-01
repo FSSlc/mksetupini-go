@@ -42,6 +42,7 @@ mksetupini --arch x86_64 --releasearea /srv/cygwin --inifile /srv/cygwin/x86_64/
 | `-u, --inifile` | 输出文件（必填） |
 | `--releasearea` | 发布目录根，默认 `/var/ftp/pub/cygwin` |
 | `--disable-check` | 关闭检查，可逗号分隔或重复：`missing-curr, missing-depended-package, missing-obsoleted-package, missing-required-package, curr-most-recent, missing-build-depended-package` |
+| `--check-ini FILE` | 只检查已有 setup.ini（可为 .xz/.zst/.bz2）里 setup.exe 无法解析的字符，然后退出 |
 | `--strict` | 完全按 calm 行为：命名不规范、缺源码包、时间戳顺序等都算致命错误，不写 setup.ini |
 | `--ignore-errors` | 仅在 `--strict` 下有意义：读包阶段出错时仍继续 |
 | `--release` / `--setup-version` | 写入 `release:` / `setup-version:` |
@@ -94,3 +95,12 @@ mksetupini --arch x86_64 --releasearea /srv/cygwin --inifile /srv/cygwin/x86_64/
 
 与官方 setup.ini 相比，唯一的系统性差别是官方会给无人维护的包追加 `Unmaintained` 分类（来自维护者列表 `--pkglist`，本工具未实现）；另外官方镜像不发布 `override.hint`，所以镜像下来的目录生成不出 `replace-versions:`。
 
+
+## setup.exe 报 `syntax error, unexpected $end, expecting COMMA or NL`（v0.4.0 修复）
+
+原因：setup.exe 的词法分析器在引号外遇到非 ASCII 字节（如 hint 的 `requires:` 里混入的不间断空格 U+00A0、全角空格 U+3000）时，会把它当成文件结尾。calm（Python）的 `\s` / `split()` 会把这些 Unicode 空白当分隔符吃掉，旧版 Go 移植只认 ASCII 空白，于是把它原样写进了 `depends2:` 行。
+
+修复：
+- 所有从 calm 移植的正则与 split 改为与 Python 一致的 Unicode 空白定义；
+- 写 setup.ini 前做一遍安全检查：引号外的非 ASCII 字符（空白改空格、其他删除），并给出警告（行号 + 包名）；
+- 新增 `--check-ini FILE`：检查已有的 setup.ini / setup.xz / setup.zst / setup.bz2，列出 setup.exe 无法解析的位置，有问题时退出码 1。

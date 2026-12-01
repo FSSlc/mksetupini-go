@@ -555,8 +555,8 @@ func readHints(p, fn string, kind hint.Kind, strict, calmStrict bool) *hint.Hint
 }
 
 var (
-	constraintStripRe = regexp.MustCompile(`(.*)\s+\(.*?\)`)
-	constraintSplitRe = regexp.MustCompile(`\(.*?\)|\s+`)
+	constraintStripRe = regexp.MustCompile(pystr.Re(`(.*)\s+\(.*?\)`))
+	constraintSplitRe = regexp.MustCompile(pystr.Re(`\(.*?\)|\s+`))
 )
 
 // ProcessPackageConstraintList splits a requires: value into a sorted list of
@@ -613,7 +613,7 @@ func ProcessPackageConstraintList(pcl string) []string {
 	return out
 }
 
-var stripVersionRe = regexp.MustCompile(`(.*)\s+\(.*\)`)
+var stripVersionRe = regexp.MustCompile(pystr.Re(`(.*)\s+\(.*\)`))
 
 // DeplistWithoutVersions drops version constraints from dependencies.
 func DeplistWithoutVersions(dpl []string) []string {
@@ -625,7 +625,7 @@ func DeplistWithoutVersions(dpl []string) []string {
 }
 
 var (
-	sdescColonRe  = regexp.MustCompile(`^"(.*?)(\s*:|\s+-)`)
+	sdescColonRe  = regexp.MustCompile(pystr.Re(`^"(.*?)(\s*:|\s+-)`))
 	pkgBasenameRe = regexp.MustCompile(`^lib(.*?)(|-devel|\d*)$`)
 )
 
@@ -650,7 +650,7 @@ func cleanHints(p string, h *hint.Hints, warnings, calmStrict bool) bool {
 
 var sumCache = map[string]map[string]string{}
 
-var sumLineRe = regexp.MustCompile(`^(\S+)\s+(?:\*|)(\S+)$`)
+var sumLineRe = regexp.MustCompile(pystr.Re(`^(\S+)\s+(?:\*|)(\S+)$`))
 
 func sha512sumFileRead(sumFn string) map[string]string {
 	if m, ok := sumCache[sumFn]; ok {
@@ -728,13 +728,13 @@ func repairHints(p string, h *hint.Hints, kind hint.Kind) {
 		// would end the string early
 		inner = strings.ReplaceAll(inner, `"`, "'")
 		if k == "sdesc" {
-			inner = strings.Join(strings.Fields(inner), " ")
+			inner = strings.Join(pystr.Split(inner), " ")
 		}
 		h.SetStr(k, `"`+inner+`"`)
 	}
 	for _, k := range []string{"category", "requires", "depends", "obsoletes", "provides", "conflicts", "build-depends", "external-source", "version", "epoch"} {
 		if h.Has(k) {
-			h.SetStr(k, strings.Join(strings.Fields(h.Str(k)), " "))
+			h.SetStr(k, strings.Join(pystr.Split(h.Str(k)), " "))
 		}
 	}
 	if kind == hint.PVR || kind == hint.SPVR {

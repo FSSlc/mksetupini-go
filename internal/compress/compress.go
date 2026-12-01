@@ -70,3 +70,31 @@ func WriteCompressed(inifile, format string) (string, error) {
 	}
 	return out, os.Rename(tmp.Name(), out)
 }
+
+// ReadMaybeCompressed reads fn, decompressing it if its name ends in
+// .xz, .zst or .bz2.
+func ReadMaybeCompressed(fn string) ([]byte, error) {
+	f, err := os.Open(fn)
+	if err != nil {
+		return nil, err
+	}
+	defer f.Close()
+	var r io.Reader = f
+	switch filepath.Ext(fn) {
+	case ".xz":
+		r, err = xz.NewReader(f)
+	case ".zst":
+		var d *zstd.Decoder
+		d, err = zstd.NewReader(f)
+		if err == nil {
+			defer d.Close()
+			r = d
+		}
+	case ".bz2":
+		r, err = dbzip2.NewReader(f, nil)
+	}
+	if err != nil {
+		return nil, err
+	}
+	return io.ReadAll(r)
+}

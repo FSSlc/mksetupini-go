@@ -78,3 +78,17 @@ func CompareRunes(a, b string) int {
 	}
 	return 0
 }
+
+// ReSpace is a regexp character class body matching exactly what Python's
+// re module matches with \s on str patterns (Unicode whitespace). Go's \s
+// only matches ASCII whitespace, so regexps ported from calm use this.
+const ReSpace = `\t\n\v\f\r \x1c-\x1f\x85\xa0\x{1680}\x{2000}-\x{200a}\x{2028}\x{2029}\x{202f}\x{205f}\x{3000}`
+
+// Re rewrites \s and \S in a Python-style pattern to Python's Unicode
+// whitespace classes (only outside [...] classes; inside a class use
+// ReSpace directly).
+func Re(pat string) string {
+	pat = strings.ReplaceAll(pat, `\s`, `[`+ReSpace+`]`)
+	pat = strings.ReplaceAll(pat, `\S`, `[^`+ReSpace+`]`)
+	return pat
+}

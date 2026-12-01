@@ -2,6 +2,7 @@ package pkgset
 
 import (
 	"bufio"
+	"bytes"
 	"fmt"
 	"io"
 	"os"
@@ -10,6 +11,7 @@ import (
 
 	"github.com/liuchang/mksetupini-go/internal/logx"
 	"github.com/liuchang/mksetupini-go/internal/pastmistakes"
+	"github.com/liuchang/mksetupini-go/internal/pystr"
 )
 
 const headerFmt = `# This file was automatically generated at %s.
@@ -24,12 +26,20 @@ const headerFmt = `# This file was automatically generated at %s.
 // WriteSetupIni writes setup.ini to opts.IniFile.
 func WriteSetupIni(opts *Options, packages Packages, arch string) error {
 	logx.Debug("writing %s", opts.IniFile)
+	var buf bytes.Buffer
+	if err := RenderSetupIni(&buf, opts, packages, arch); err != nil {
+		return err
+	}
+	// safety net: never write anything setup.exe's lexer stops on
+	data, probs := SanitizeForSetup(buf.Bytes())
+	logSetupProblems(probs, true)
+
 	f, err := os.Create(opts.IniFile)
 	if err != nil {
 		return err
 	}
 	w := bufio.NewWriter(f)
-	if err := RenderSetupIni(w, opts, packages, arch); err != nil {
+	if _, err := w.Write(data); err != nil {
 		f.Close()
 		return err
 	}
@@ -86,7 +96,7 @@ func writePackageHeader(w io.Writer, pn string, po *Package) {
 	if po.Orphaned {
 		category += " unmaintained"
 	}
-	cats := strings.Fields(category)
+	cats := pystr.Split(category)
 	for i, c := range cats {
 		cats[i] = upperFirst(c)
 	}

@@ -17,6 +17,7 @@ import (
 	"github.com/liuchang/mksetupini-go/internal/hint"
 	"github.com/liuchang/mksetupini-go/internal/logx"
 	"github.com/liuchang/mksetupini-go/internal/pkgset"
+	"github.com/liuchang/mksetupini-go/internal/pystr"
 )
 
 var version = "dev"
@@ -64,6 +65,7 @@ func run(argv []string, stderr io.Writer) int {
 	allAarch64 := fs.Bool("no-aarch64-restriction", false, "do not hide non-base packages on aarch64 (calm currently does)")
 	timestamp := fs.String("timestamp", os.Getenv("SOURCE_DATE_EPOCH"), "generation time as unix seconds (default: now, or $SOURCE_DATE_EPOCH)")
 	showVersion := fs.Bool("version", false, "print version and exit")
+	checkIni := fs.String("check-ini", "", "only check an existing setup.ini/.xz/.zst/.bz2 for characters setup.exe cannot parse, then exit")
 
 	if err := fs.Parse(argv); err != nil {
 		if err == flag.ErrHelp {
@@ -85,6 +87,10 @@ func run(argv []string, stderr io.Writer) int {
 		level = logx.DEBUG
 	}
 	logx.Setup(prog, level, stderr)
+
+	if *checkIni != "" {
+		return doCheckIni(*checkIni, os.Stdout)
+	}
 
 	valid := append([]string{}, pkgset.Arches...)
 	valid = append(valid, pkgset.ArchivedArches...)
@@ -212,7 +218,7 @@ func printStats(packages pkgset.Packages) {
 		if !h.Has("category") {
 			continue
 		}
-		for _, c := range strings.Fields(h.Str("category")) {
+		for _, c := range pystr.Split(h.Str("category")) {
 			c = strings.ToLower(c)
 			if _, ok := hist[c]; !ok {
 				order = append(order, c)
@@ -224,4 +230,21 @@ func printStats(packages pkgset.Packages) {
 	for _, c := range order {
 		fmt.Printf("%16s: %4d\n", c, hist[c])
 	}
+}
+
+func doCheckIni(fn string, stdout io.Writer) int {
+	data, err := compress.ReadMaybeCompressed(fn)
+	if err != nil {
+		logx.Error("cannot read %s: %v", fn, err)
+		return 2
+	}
+	probs := pkgset.CheckSetupIni(data)
+	for _, p := range probs {
+		fmt.Fprintf(stdout, "line %d (package '%s'): character %+q outside quotes\n", p.Line, p.Package, p.Text)
+	}
+	if len(probs) > 0 {
+		return 1
+	}
+	fmt.Fprintf(stdout, "%s: OK\n", fn)
+	return 0
 }

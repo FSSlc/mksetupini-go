@@ -8,6 +8,7 @@ import (
 
 	"github.com/liuchang/mksetupini-go/internal/logx"
 	"github.com/liuchang/mksetupini-go/internal/pastmistakes"
+	"github.com/liuchang/mksetupini-go/internal/pystr"
 	"github.com/liuchang/mksetupini-go/internal/version"
 )
 
@@ -310,7 +311,7 @@ func Validate(opts *Options, packages Packages) bool {
 
 		// sanity check any 'replace-versions' override
 		if po.OverrideHints.Has("replace-versions") {
-			for _, rv := range strings.Fields(po.OverrideHints.Str("replace-versions")) {
+			for _, rv := range pystr.Split(po.OverrideHints.Str("replace-versions")) {
 				bv := po.BestVersion
 				if bv != nil && version.Compare(rv, bv.VR) <= 0 {
 					logx.Warning("package '%s' replace-versions: uselessly lists version '%s', which is <= current version '%s'", p, rv, *bv)
@@ -597,7 +598,7 @@ func assignImportance(packages Packages) {
 		if po.BestVersion == nil {
 			return false
 		}
-		for _, c := range strings.Fields(strings.ToLower(po.EditionHints(*po.BestVersion).Str("category"))) {
+		for _, c := range pystr.Split(strings.ToLower(po.EditionHints(*po.BestVersion).Str("category"))) {
 			if c == "base" {
 				return true
 			}

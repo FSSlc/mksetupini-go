@@ -42,7 +42,8 @@ mksetupini --arch x86_64 --releasearea /srv/cygwin --inifile /srv/cygwin/x86_64/
 | `-u, --inifile` | 输出文件（必填） |
 | `--releasearea` | 发布目录根，默认 `/var/ftp/pub/cygwin` |
 | `--disable-check` | 关闭检查，可逗号分隔或重复：`missing-curr, missing-depended-package, missing-obsoleted-package, missing-required-package, curr-most-recent, missing-build-depended-package` |
-| `--ignore-errors` | 读包阶段出错时仍继续 |
+| `--strict` | 完全按 calm 行为：命名不规范、缺源码包、时间戳顺序等都算致命错误，不写 setup.ini |
+| `--ignore-errors` | 仅在 `--strict` 下有意义：读包阶段出错时仍继续 |
 | `--release` / `--setup-version` | 写入 `release:` / `setup-version:` |
 | `--stats` | 打印分类统计 |
 | `-v` / `-vv` | 显示 INFO / DEBUG 日志 |
@@ -51,6 +52,16 @@ mksetupini --arch x86_64 --releasearea /srv/cygwin --inifile /srv/cygwin/x86_64/
 | `--timestamp` | 固定生成时间（也读取 `$SOURCE_DATE_EPOCH`），便于复现 |
 
 客户端：`setup-x86_64.exe -X -s file:///...` 或 http 地址。`-X` 跳过签名校验（本工具不生成 `setup.ini.sig`）。
+
+## 默认宽松模式（v0.2.0 起）
+
+不加 `--strict` 时：
+
+- 版本号含 `-`、含非法字符、不以数字开头、sdesc 以包名开头：不再算错，只在 `-v` 下提示
+- 缺源码包、新版本时间戳比老版本旧（curr-most-recent）、源码包没有对应安装包、同源包当前版本不一致、空安装包未归入 _obsolete：不再算错，只在 `-v` 下提示
+- 依赖缺失、external-source 不存在、arch 不兼容等：打印警告，继续生成
+- 读包阶段出错（缺 hint、hint 语法错误、文件名不规范等）：跳过受影响的包，其余照常写入 setup.ini
+- 发布目录不存在时直接报错退出（calm 会写出一个空 setup.ini）
 
 ## 与 calm 的差异
 
@@ -67,7 +78,7 @@ mksetupini --arch x86_64 --releasearea /srv/cygwin --inifile /srv/cygwin/x86_64/
 - `testdata/calm/`：calm 自带测试仓库 + calm 生成的期望输出（x86_64 / aarch64 / 严格模式日志）
 - `testdata/fixtures/`：calm 对 3000+ 组版本比较、1500 组依赖串、2500 个 hint 文件的输出
 - `testdata/tarcases/`：47 个压缩包边界用例（空包、截断、扩展名不符等）
-- `testdata/gen/`：随机仓库生成器 + 与 calm 的差分测试脚本 `difftest.sh`
+- `testdata/gen/`：随机仓库生成器 + 与 calm 的差分测试脚本 `difftest.sh`（以 `--strict` 对比）
 
 许可证：calm 为 MIT 许可，本移植沿用 MIT。
 

@@ -52,7 +52,8 @@ func run(argv []string, stderr io.Writer) int {
 	inifile := fs.StringP("inifile", "u", "", "output filename (required)")
 	relarea := fs.String("releasearea", "/var/ftp/pub/cygwin", "release directory")
 	disable := fs.StringSlice("disable-check", nil, "checks to disable {"+strings.Join(disableCheckChoices, ",")+"} (comma separated or repeated)")
-	ignoreErrors := fs.Bool("ignore-errors", false, "ignore errors while reading packages")
+	ignoreErrors := fs.Bool("ignore-errors", false, "with --strict: ignore errors while reading packages")
+	strict := fs.Bool("strict", false, "behave exactly like calm: naming, missing source, timestamp ordering etc. are fatal errors")
 	okmissing := fs.StringArray("okmissing", nil, "obsolete, use --disable-check")
 	_ = fs.MarkHidden("okmissing")
 	release := fs.String("release", "", "value for setup-release key")
@@ -138,7 +139,7 @@ func run(argv []string, stderr io.Writer) int {
 		SetupVersion:    *setupVersion,
 		DisableCheck:    dc,
 		IgnoreErrors:    *ignoreErrors,
-		Strict:          true,
+		Strict:          *strict,
 		AllowAllAarch64: *allAarch64,
 	}
 	if *timestamp != "" {
@@ -160,9 +161,12 @@ func doMain(opts *pkgset.Options, stats bool, compressFormats []string) int {
 	}
 	packages, readErr := pkgset.ReadPackages(opts.RelArea, opts)
 	if readErr {
-		if !opts.IgnoreErrors {
+		if opts.Strict && !opts.IgnoreErrors {
 			logx.Error("errors reading package set, not writing setup.ini")
 			return 1
+		}
+		if !opts.Strict {
+			logx.Warning("problems reading package set; affected packages are skipped (use --strict for calm behaviour)")
 		}
 	}
 

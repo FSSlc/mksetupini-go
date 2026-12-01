@@ -8,7 +8,7 @@ rc=0
 for arch in x86_64 aarch64; do
   for seed in 0 1 2; do
     PYTHONHASHSEED=$seed PYTHONPATH=$CALM $PY -m calm.mksetupini --arch $arch --inifile $T/py.ini --releasearea $REL --release r "$@" -v 2>$T/py.log; prc=$?
-    $GO --arch $arch --inifile $T/go.ini --releasearea $REL --release r "$@" -v 2>$T/go.log; grc=$?
+    $GO --strict --arch $arch --inifile $T/go.ini --releasearea $REL --release r "$@" -v 2>$T/go.log; grc=$?
     [ $prc = $grc ] || { echo "RC differ $arch: py=$prc go=$grc"; rc=1; }
     for f in py go; do
       [ -f $T/$f.ini ] && sed -i '1s/at .*/at X./; s/^setup-timestamp: .*/setup-timestamp: X/' $T/$f.ini

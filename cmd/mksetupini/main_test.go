@@ -80,7 +80,7 @@ func TestGoldenAgainstCalm(t *testing.T) {
 	for _, arch := range []string{"x86_64", "aarch64"} {
 		var stderr bytes.Buffer
 		rc := run([]string{"--arch", arch, "--inifile", arch + ".ini", "--releasearea", "relarea",
-			"--release", "repo-label", "--ignore-errors", "-v"}, &stderr)
+			"--release", "repo-label", "--strict", "--ignore-errors", "-v"}, &stderr)
 		if rc != 0 {
 			t.Fatalf("%s: rc=%d\n%s", arch, rc, stderr.String())
 		}
@@ -105,7 +105,7 @@ func TestStrictModeRefusesToWrite(t *testing.T) {
 	defer done()
 	os.Args[0] = "mksetupini"
 	var stderr bytes.Buffer
-	rc := run([]string{"--arch", "x86_64", "--inifile", "strict.ini", "--releasearea", "relarea"}, &stderr)
+	rc := run([]string{"--arch", "x86_64", "--inifile", "strict.ini", "--releasearea", "relarea", "--strict"}, &stderr)
 	if rc != 1 {
 		t.Fatalf("rc=%d", rc)
 	}
@@ -148,5 +148,22 @@ func TestBadArgs(t *testing.T) {
 		if rc := run(args, &stderr); rc != 2 {
 			t.Errorf("%v: rc=%d", args, rc)
 		}
+	}
+}
+
+func TestLenientDefaultWrites(t *testing.T) {
+	_, done := setup(t)
+	defer done()
+	var stderr bytes.Buffer
+	rc := run([]string{"--arch", "x86_64", "-u", "lenient.ini", "--releasearea", "relarea"}, &stderr)
+	if rc != 0 {
+		t.Fatalf("rc=%d\n%s", rc, stderr.String())
+	}
+	b, err := os.ReadFile("lenient.ini")
+	if err != nil || !strings.Contains(string(b), "\n@ arc\n") {
+		t.Fatalf("lenient.ini not written correctly: %v", err)
+	}
+	if strings.Contains(stderr.String(), "contains '-' in version") {
+		t.Errorf("'-' in version should be quiet by default")
 	}
 }

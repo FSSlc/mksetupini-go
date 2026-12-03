@@ -196,6 +196,17 @@ func doMain(opts *pkgset.Options, stats bool, compressFormats []string) int {
 		}
 		logx.Info("wrote %s", out)
 	}
+	// setup.exe prefers setup.zst > setup.xz > setup.bz2 > setup.ini, so a
+	// stale compressed copy left over from a mirror hides the new index.
+	for _, f := range compress.Formats {
+		if contains(compressFormats, f) {
+			continue
+		}
+		if old := compress.OutputName(opts.IniFile, f); fileExists(old) {
+			logx.Warning("%s exists but was not regenerated; setup.exe prefers it over %s (use --compress %s or delete it)", old, filepath.Base(opts.IniFile), f)
+		}
+	}
+
 	if stats {
 		printStats(packages)
 	}
@@ -247,4 +258,9 @@ func doCheckIni(fn string, stdout io.Writer) int {
 	}
 	fmt.Fprintf(stdout, "%s: OK\n", fn)
 	return 0
+}
+
+func fileExists(fn string) bool {
+	st, err := os.Stat(fn)
+	return err == nil && st.Mode().IsRegular()
 }
